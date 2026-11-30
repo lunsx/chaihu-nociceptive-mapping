@@ -1,0 +1,340 @@
+﻿receptor_partner,classification,receptor_is_complex,signaling_mechanism,proximal_effector,functional_interface,response_role,response_strength_prior
+integrin_a4b1_complex,Cell adhesion by Phospholipase,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+integrin_a5b1_complex,Cell adhesion by Phospholipase,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RAMP3_complex,Signaling by Adrenomedullin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O60896,Signaling by Adrenomedullin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RAMP2_complex,Signaling by Adrenomedullin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q01718,Signaling by Agouti-related protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P41968,Signaling by Agouti-related protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P32245,Signaling by Agouti-related protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P33032,Signaling by Agouti-related protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q01726,Signaling by Agouti-related protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+LRP4_MUSK_complex,Signaling by Agrin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q13332,Signaling by Agrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30988,Signaling by Amylin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+AMY1_receptor,Signaling by Amylin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+AMY2_receptor,Signaling by Amylin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+AMY3_receptor,Signaling by Amylin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q02763,Signaling by Angiopoietin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30556,Signaling by Angiotensinogen,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P50052,Signaling by Angiotensinogen,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P21462,Signaling by Annexin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25090,Signaling by Annexin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25089,Signaling by Annexin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P35414,Signaling by Apelin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O95477,Signaling by Apolipoprotein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+CUBN_AMN_complex,Signaling by Apolipoprotein,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+TREM2_receptor,Signaling by Apolipoprotein,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q0VD83,Signaling by Apolipoprotein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P08138,Signaling by Beta-nerve growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P04629,Signaling by Beta-nerve growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q99523,Signaling by Beta-nerve growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+ACVL1_ACVR2A,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVL1_BMPR2,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMPR1B_BMPR2,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMR1A_ACR2A,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMR1B_AVR2A,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMR1A_AVR2B,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMR1B_AVR2B,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+BMPR1A_BMPR2,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVR_1A2A_receptor,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVR_1A2B_receptor,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVR1_BMPR2,Signaling by BMP,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+Q16620,Signaling by Brain-derived neurotrophic factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RAMP1_complex,Signaling by Calcitonin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q96RI0,Signaling by Cathepsin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P51685,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+O00590,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P51677,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P27487,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P41597,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P51679,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+Q9NPB9,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P32248,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+O00421,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+Q16570,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P51684,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P51686,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P32246,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P46092,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P51681,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+O95800,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P25024,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P25025,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P49238,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P49682,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P25106,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P61073,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P32302,Signaling by Chemokines,False,GPCR Gi/o,PI3K/钙动员,神经炎症/趋化,神经炎症,弱-中
+P32238,Signaling by Cholecystokinin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P32239,Signaling by Cholecystokinin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P49685,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9UGT4,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O60242,Signaling by Complement,False,GPCR(C3a/C5a),钙动员,神经炎症,神经炎症,弱-中
+Q16581,Signaling by Complement,False,GPCR(C3a/C5a),钙动员,神经炎症,神经炎症,弱-中
+Q9P296,Signaling by Complement,False,GPCR(C3a/C5a),钙动员,神经炎症,神经炎症,弱-中
+integrin_aMb2_complex,Signaling by Complement,True,GPCR(C3a/C5a),钙动员,神经炎症,神经炎症,弱-中
+P21730,Signaling by Complement,False,GPCR(C3a/C5a),钙动员,神经炎症,神经炎症,弱-中
+Q13324,Signaling by Corticotropin-releasing factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P07333,Signaling by Colony-Stimulating factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q99062,Signaling by Colony-Stimulating factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH_BOC_transmembrane_receptor,Signaling by Desert hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH_CDON_transmembrane_receptor,Signaling by Desert hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH_GAS1_transmembrane_receptor,Signaling by Desert hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25101,Signaling by Endothelin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P24530,Signaling by Endothelin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P29317,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P29320,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P54764,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P54756,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q15375,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P29322,Signaling by Ephrin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P00533,Signaling by Epidermal growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q15303,Signaling by Epidermal growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P11362,Signaling by Fibroblast growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P21802,Signaling by Fibroblast growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P22607,Signaling by Fibroblast growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P22455,Signaling by Fibroblast growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+integrin_aVb3_complex,Signaling by Fibroblast growth factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+BetaKlotho_FGFR4,Signaling by Fibroblast growth factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Klotho_FGFR1,Signaling by Fibroblast growth factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P18627,Signaling by Fibroblast growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P47211,Signaling by Galanin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+GALR1,Signaling by Galanin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O43603,Signaling by Galanin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+GALR2,Signaling by Galanin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O60755,Signaling by Galanin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+GALR3,Signaling by Galanin,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q12866,Signaling by Galectin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q8TDQ0,Signaling by Galectin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P07237,Signaling by Galectin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9Y653,Signaling by Gastrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P48546,Signaling by Gastrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30550,Signaling by Gastrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P28336,Signaling by Gastrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30530,Signaling by Growth arrest,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q06418,Signaling by Growth arrest,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+ACVR_1B2B_receptor,Signaling by Growth differentiation factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVR_1B2A_receptor,Signaling by Growth differentiation factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+TGFR_AVR2A,Signaling by Growth differentiation factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+TGFR_AVR2B,Signaling by Growth differentiation factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+TGFR_BMPR2,Signaling by Growth differentiation factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+P21860,Signaling by Betacellulin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q02643,Signaling by Growth hormone-releasing hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q92847,Signaling by Growth hormone-releasing hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O43194,Signaling by Growth hormone-releasing hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P06213,Signaling by Insulin-like precursor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q8WXD0,Signaling by Insulin-like precursor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q8TDU9,Signaling by Insulin-like precursor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+IGF1R_enhancerComGPC3,Signaling by Insulin-like growth factor,True,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P08069,Signaling by Insulin-like growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+integrin_a6b4_complex,Signaling by Insulin-like growth factor,True,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P11717,Signaling by Insulin-like growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q86XT9,Signaling by Insulin-like growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q9H665,Signaling by Insulin-like growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Type_I_IFNR,Signaling by Interferon,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Type_III_IFNR,Signaling by Interferon,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL28_receptor,Signaling by Interferon,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL10_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL11_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL13_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q14627,Signaling by Interleukin,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL15_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL17_receptor_AE,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL17_receptor_AC,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL18_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL20_receptor_Type_I,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL1_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL1_receptor_inhibitor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL36_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL2_receptor_HA,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL2_receptor_I,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL20_receptor_Type_II,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL21_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL22_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL17_receptor_AB,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL26_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL33_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL37_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL4_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL5_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL6_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+IL7_receptor,Signaling by Interleukin,True,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+NKG2D_II_receptor,Signaling by Killer Cell Lectin Like Receptor K1,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P46663,Signaling by Kininogen,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30411,Signaling by Kininogen,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P13591,Signaling by Leucine-Rich Repeat Transmembrane Neuronal Protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P46094,Signaling by Lymphotactin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9UM73,Signaling by Midkine,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P23471,Signaling by Midkine,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+MIS_receptor_3,Signaling by Muellerian-inhibiting factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+MIS_receptor_1,Signaling by Muellerian-inhibiting factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+MIS_receptor_2,Signaling by Muellerian-inhibiting factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P43146,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+O60469,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q6ZN44,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q8IZJ1,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+O95185,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q6UXZ4,Signaling by Netrin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q9HB89,Signaling by Neuromedin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9GZQ4,Signaling by Neuromedin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P48146,Signaling by Neuropeptide precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9GZQ6,Signaling by Neuropeptide precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9Y5X5,Signaling by Neuropeptide precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P16066,Signaling by Neuropeptide precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q6W5P4,Signaling by Neuropeptide precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30989,Signaling by Neurotensin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O95665,Signaling by Neurotensin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RET_receptor_2,Signaling by Neurotrophin,True,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+Q16288,Signaling by Neurotrophin,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+NODAL_receptor_IbIIa_CFC1,Signaling by NODAL,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+NODAL_receptor_IbIIb_CFC1,Signaling by NODAL,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+NODAL_receptor_IcIIb_CFC1,Signaling by NODAL,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+LIFR,Signaling by Oncostatin-M precursor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+OSMR,Signaling by Oncostatin-M precursor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P41143,Signaling by Opioid,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P41145,Signaling by Opioid,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P35372,Signaling by Opioid,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O43613,Signaling by Orexin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O43614,Signaling by Orexin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P37288,Signaling by Oxytocin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P47901,Signaling by Oxytocin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30518,Signaling by Oxytocin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30559,Signaling by Oxytocin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q03431,Signaling by Parathyroid hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P49190,Signaling by Parathyroid hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P49683,Signaling by Parathyroid hormone,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P41586,Signaling by Pituitary adenylate,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P32241,Signaling by Pituitary adenylate,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P41587,Signaling by Pituitary adenylate,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P17948,Signaling by Placenta growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+FLT1_complex,Signaling by Placenta growth factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O14786,Signaling by Placenta growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O60462,Signaling by Placenta growth factor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q03405,Signaling by Plasminogen Activator,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P16234,Signaling by Platelet-derived growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+PDGFR_complex,Signaling by Platelet-derived growth factor,True,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P09619,Signaling by Platelet-derived growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P43220,Signaling by Pro-glucagon precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O95838,Signaling by Pro-glucagon precursor,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q99705,Signaling by Pro-MHC,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q969V1,Signaling by Pro-MHC,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25929,Signaling by Pro-neuregulin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P49146,Signaling by Pro-neuregulin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P50391,Signaling by Pro-neuregulin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q15761,Signaling by Pro-neuregulin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30968,Signaling by Progonadoliberin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q96P88,Signaling by Progonadoliberin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q8TCW9,Signaling by Prokineticin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q8NFJ6,Signaling by Prokineticin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P16471,Signaling by Prolactin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9HBX9,Signaling by Relaxin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O15354,Signaling by Prosaposin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O60883,Signaling by Prosaposin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9BXB1,Signaling by R-spondin,False,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+O75473,Signaling by R-spondin,False,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+Q9HBX8,Signaling by R-spondin,False,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+Q14114,Signaling by Reelin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P98155,Signaling by Reelin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q99788,Signaling by Retinoid acid,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O75197,Signaling by Sclerostin domain-containing protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PlexinA1_complex3,Signaling by Semaphorin,True,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+PlexinA2_complex1,Signaling by Semaphorin,True,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+PlexinA3_complex1,Signaling by Semaphorin,True,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+PlexinA4_complex1,Signaling by Semaphorin,True,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q9Y4D7,Signaling by Semaphorin,False,轴突导向受体,细胞骨架重排,轴突导向/再生,再生/轴突,间接
+Q9Y6N7,Signaling by SLIT and NTRK-like protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9HCK4,Signaling by SLIT and NTRK-like protein,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30872,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30874,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P32745,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P31391,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P35346,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P10912,Signaling by Somatostatin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH2_BOC_transmembrane_receptor,Signaling by Sonic hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH2_CDON_transmembrane_receptor,Signaling by Sonic hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+PTCH2_GAS1_transmembrane_receptor,Signaling by Sonic hedgehog,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q96PE1,Signaling by Syndecan,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25103,Signaling by Tachykinins,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P21452,Signaling by Tachykinins,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P29371,Signaling by Tachykinins,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O95136,Signaling by TAFA,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9UP52,Signaling by Transferrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P02786,Signaling by Transferrin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+TGFbeta_receptor2,Signaling by Transforming growth factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+integrin_aVb6_complex,Signaling by Transforming growth factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+TGFbeta_receptor1,Signaling by Transforming growth factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+Q03167,Signaling by Transforming growth factor,False,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+integrin_aVb8_complex,Signaling by Transforming growth factor,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+P25445,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O95407,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O00220,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O14763,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O14798,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q9UBN6,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O00300,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O14788,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q9NP84,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q93038,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+O14836,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q02223,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q96RJ3,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+P36941,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q9Y5U5,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q07011,Signaling by Tumor necrosis factor,False,细胞因子受体,"JAK/STAT, NF-kB",神经炎症,神经炎症,中
+Q9UKP6,Signaling by Urocortin/Urotensin,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P35968,Signaling by Vascular endothelial growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P35916,Signaling by Vascular endothelial growth factor,False,受体酪氨酸激酶,MAPK/PI3K-AKT,"再生/存活,离子通道磷酸化",再生/轴突,中-强
+P47872,Signaling by Vasoactive Intestinal Peptide,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Glycoprotein_Ib_complex,Signaling by von Willebrand factor,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+FZD1_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD10_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD2_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD3_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD4_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD5_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD6_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD7_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD8_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FDZ8_RYK,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+FZD9_LRP5,Signaling by WNT,True,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+Q01973,Signaling by WNT,False,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+Q01974,Signaling by WNT,False,Wnt 通路,beta-catenin/PCP,发育/再生,再生/轴突,间接
+ACVR_1C2A_receptor,Signaling by Inhibin/Activin,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+ACVR_1C2B_receptor,Signaling by Inhibin/Activin,True,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+P27037,Signaling by Inhibin/Activin,False,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+Q13705,Signaling by Inhibin/Activin,False,Ser/Thr 激酶,SMAD 转录,再生/转录程序,再生/轴突,间接
+RET_receptor_1,Signaling by RET receptors,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RET_receptor_3,Signaling by RET receptors,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+RET_receptor_4,Signaling by RET receptors,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P30203,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P25942,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+integrin_a2Bb3_complex,,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P31358,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P26842,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+CNTF_1R,,True,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P19235,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q15758,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P36888,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P23945,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P08581,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q969F8,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P10721,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q86SQ4,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q8WUG5,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P48357,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P22888,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O43193,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q04912,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q96MS0,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O75509,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P35613,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9UNN8,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q96P65,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+O75787,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+Q9NR97,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P48960,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P16150,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P40238,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P34981,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
+P16473,,False,GPCR(神经肽),IP3/DAG 或 cAMP,兴奋性调节/敏化,外周敏化,弱-中
