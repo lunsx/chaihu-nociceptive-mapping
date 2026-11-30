@@ -1,0 +1,10 @@
+﻿precursor,mature_effector,receptor_gene,processing
+AGT,Angiotensin II,AGTR1/AGTR2,renin then ACE
+KNG1,Bradykinin,BDKRB1/BDKRB2,kallikrein
+C3,C3a anaphylatoxin,C3AR/C5AR2,complement convertase
+C5,C5a anaphylatoxin,C5AR1/C5AR2,C5 convertase
+POMC,alpha-MSH/ACTH,MC1-5R,prohormone convertases
+KISS1,Kisspeptin,KISS1R,furin/PC
+PPBP,NAP-2/CTAP-3,CXCR1/CXCR2,leukocyte proteases
+PENK,met/leu-enkephalin,OPRM1/OPRD1/OPRK1,prohormone convertases
+PMCH,Melanin-concentrating hormone,MCHR1,prohormone convertases
