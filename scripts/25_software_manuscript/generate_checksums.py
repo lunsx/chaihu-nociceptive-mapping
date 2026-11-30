@@ -19,8 +19,12 @@ def sha256(path):
 
 rows = []
 for rel in tracked:
+    rel = rel.replace("\\", "/")
+    # 清单文件无法包含自身的稳定哈希（自引用），排除自身
+    if rel == "scripts/25_software_manuscript/checksums.csv":
+        continue
     p = os.path.join(REPO, rel)
-    rows.append({"file": rel.replace("\\", "/"),
+    rows.append({"file": rel,
                  "size_bytes": os.path.getsize(p),
                  "sha256": sha256(p)})
 
