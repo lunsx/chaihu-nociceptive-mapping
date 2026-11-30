@@ -1,0 +1,242 @@
+[
+  {
+    "accession": "GSE225580",
+    "title": "Endothelin-1-Endothelin B complex contributes to oligodendrocyte differentiation and myelin deficits during preterm white matter injury",
+    "summary": "Preterm cerebral white matter injury (WMI), a major form of prenatal brain injury, may potentially be treated by oligodendrocyte (OL) precursor cell (OPC) transplantation. However, the defective differentiation of OPCs during WMI seriously hampers the clinical application of OPC transplantation. Thu",
+    "gdsType": "",
+    "n_samples": 2,
+    "pubdate": ""
+  },
+  {
+    "accession": "GPL1261",
+    "title": "[Mouse430_2] Affymetrix Mouse Genome 430 2.0 Array",
+    "summary": "Affymetrix submissions are typically submitted to GEO using the GEOarchive method described at http://www.ncbi.nlm.nih.gov/projects/geo/info/geo_affy.html  June 03, 2009: annotation table updated with netaffx build 28 June 07, 2012: annotation table updated with netaffx build 32 June 23, 2016: annot",
+    "gdsType": "",
+    "n_samples": 59178,
+    "pubdate": ""
+  },
+  {
+    "accession": "GPL96",
+    "title": "[HG-U133A] Affymetrix Human Genome U133A Array",
+    "summary": "Affymetrix submissions are typically submitted to GEO using the GEOarchive method described at http://www.ncbi.nlm.nih.gov/projects/geo/info/geo_affy.html  June 03, 2009: annotation table updated with netaffx build 28 June 08, 2012: annotation table updated with netaffx build 32 June 24, 2016: annot",
+    "gdsType": "",
+    "n_samples": 43657,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE317728",
+    "title": "Single-cell transcriptomic atlas of glial cells in adult mouse dorsal root ganglia identifies multipotent progenitors",
+    "summary": "Sensory neuron soma and non-neuronal cells in adult dorsal root ganglia (DRG) derive from multipotent neural crest cells. Satellite glial cells (SGCs), which surround neuronal soma, were suggested to retain developmental potential, but the precise molecular identity of progenitor cells in the adult ",
+    "gdsType": "",
+    "n_samples": 4,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE298413",
+    "title": "Endothelin B receptor inhibition rescues aging-dependent neuronal regenerative decline [snRNA-seq]",
+    "summary": "Peripheral sensory neurons regenerate their axons after injury to regain function, but this ability declines with age. The mechanisms behind this decline are not fully understood. While excessive production of endothelin 1 (ET-1), a potent vasoconstrictor, is linked to many diseases that increase wi",
+    "gdsType": "",
+    "n_samples": 3,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE298412",
+    "title": "Endothelin B receptor inhibition rescues aging-dependent neuronal regenerative decline [scRNA-seq]",
+    "summary": "Peripheral sensory neurons regenerate their axons after injury to regain function, but this ability declines with age. The mechanisms behind this decline are not fully understood. While excessive production of endothelin 1 (ET-1), a potent vasoconstrictor, is linked to many diseases that increase wi",
+    "gdsType": "",
+    "n_samples": 2,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE118544",
+    "title": "Chronic hypoxia changes gene expression profile of primary rat carotid body cells: consequences on the expression of NOS isoforms and ET-1 receptors",
+    "summary": "Chronic hypoxia (CH) produces changes not fully understood in morphology and function of the carotid body (CB). To characterize the effect of CH, primary rat CB cells were exposed to 7 days of CH, total RNA was extracted, cDNA-32P synthesized and hybridized with 1185 genes printed on a nylon membran",
+    "gdsType": "",
+    "n_samples": 2,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE71021",
+    "title": "Endothelin-Mediated Changes in Gene Expression in Isolated Purified Rat Retinal Ganglion Cells",
+    "summary": "A growing body of evidence suggests that the vasoactive peptides endothelins (ETs) and their receptors (primarily the ETB receptor) are contributors to neurodegeneration in glaucoma. However, ET’s actions in retinal ganglion cells (RGCs) are not fully understood. The purpose of this study was to det",
+    "gdsType": "",
+    "n_samples": 12,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE67429",
+    "title": "Gene expression analysis in the adult carotid body stem cell niche",
+    "summary": "The carotid body (CB) is a peripheral chemoreceptor organ that suffers a profound angiogenic and neurogenic process in response to hypoxemia, to contribute to physiological adaptation of the organism. We have previously described a subpopulation of neural crest-derived stem cells residing in the org",
+    "gdsType": "",
+    "n_samples": 6,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE36833",
+    "title": "Gene Expression profiling in DBA/2J glaucoma",
+    "summary": "Glaucoma is a common ocular disorder that is a leading cause of blindness worldwide. It is characterized by the dysfunction and loss of retinal ganglion cells (RGCs). Although many studies have implicated various molecules in glaucoma, no mechanism has been shown to be responsible for the earliest d",
+    "gdsType": "",
+    "n_samples": 49,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE30701",
+    "title": "In vivo Gene Expression Profiling of Retina Post-Intravitreal Injections of Dexamethasone and Triamcinolone at Clinically Relevant Time Points for Patient Care",
+    "summary": "PURPOSE   To identify retinal genes and their relevant expression pathways affected by intravitreal injections of dexamethasone and triamcinolone acetonide in mice at clinically relevant time points for patient care. METHODS   Differential gene expression of over 34,000 well-characterized mouse gene",
+    "gdsType": "",
+    "n_samples": 18,
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825692",
+    "title": "ET-3-treated RGCs, biological rep3",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825691",
+    "title": "ET-2-treated RGCs, biological rep3",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825690",
+    "title": "ET-1-treated RGCs, biological rep3",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825689",
+    "title": "untreated RGCs, biological rep3",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825688",
+    "title": "ET-3-treated RGCs, biological rep2",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825687",
+    "title": "ET-2-treated RGCs, biological rep2",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825686",
+    "title": "ET-1-treated RGCs, biological rep2",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825685",
+    "title": "untreated RGCs, biological rep2",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825684",
+    "title": "ET-3-treated RGCs, biological rep1",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825683",
+    "title": "ET-2-treated RGCs, biological rep1",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825682",
+    "title": "ET-1-treated RGCs, biological rep1",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1825681",
+    "title": "untreated RGCs, biological rep1",
+    "summary": "Primary rat RGCs isolated from post-natal day 4-6 rat pups",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646678",
+    "title": "Differentiated NS sample #3",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646677",
+    "title": "Differentiated NS sample #2",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646676",
+    "title": "Differentiated NS sample #1",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646675",
+    "title": "Undifferentiated NS sample #3",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646674",
+    "title": "Undifferentiated NS sample #2",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSM1646673",
+    "title": "Undifferentiated NS sample #1",
+    "summary": "Adult rat carotid body",
+    "gdsType": "",
+    "n_samples": "",
+    "pubdate": ""
+  },
+  {
+    "accession": "GSE239592",
+    "title": "Serial mRNA profiling of peripheral blood monocytes from PAH patients treated with phosphodiesterase 5 inhibitors (PDE5i) and PDE5i+macitentan",
+    "summary": "Purpose: We performed single cell RNA sequencing (scRNA-seq) of peripheral blood mononuclear cells (PBMCs) from non-diseased control individuals (N=3) as well as from individuals with PAH, naïve to treatment (N=4), 3 months after phosphodiesterase 5 inhibitor (PDE5i) treatment (N=5), and 3 months af",
+    "gdsType": "",
+    "n_samples": 20,
+    "pubdate": ""
+  }
+]

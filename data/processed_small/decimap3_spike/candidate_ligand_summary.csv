@@ -1,0 +1,45 @@
+﻿ligand,liver_cell,logFC_PSC,mean_PSC,best_receptor,receptor_subunits,receptor_is_complex,best_drg_cluster,receptor_expr,n_simple_receptors,n_complex_receptors
+TGFB1,plasmacytoid dendritic cell,8.16,0.284,Q03167,TGFBR3,False,H6,0.218,1,2
+TYROBP,plasmacytoid dendritic cell,6.1,0.721,P16070,CD44,False,H11,1.759,1,0
+THBS1,centrilobular region hepatocyte,5.58,0.203,integrin_a3b1_complex,ITGB1;ITGA3,True,H10,0.734,0,1
+GAS6,plasmacytoid dendritic cell,4.93,0.34,Q06418,TYRO3,False,H7,0.202,1,0
+VEGFB,plasmacytoid dendritic cell,4.89,0.247,O14786,NRP1,False,H3,0.361,1,0
+CCL2,vein endothelial cell,4.4,0.221,Q16570,ACKR1,False,H3,0.635,1,0
+EDN1,vein endothelial cell,3.73,0.507,P25101,EDNRA,False,H13,0.933,1,0
+CXCL8,intrahepatic cholangiocyte,3.34,0.576,Q16570,ACKR1,False,H3,0.635,1,0
+ADM,endothelial cell of pericentral hepatic sinusoid,2.76,0.646,O60896,RAMP3,False,H15,0.862,1,0
+ENTPD1,vein endothelial cell,2.65,0.219,P30542,ADORA1,False,H5,0.446,1,0
+DLL4,vein endothelial cell,2.46,0.294,Q04721,NOTCH2,False,H9,0.203,1,0
+LCN2,intrahepatic cholangiocyte,2.24,0.435,Q8WUG5,SLC22A17,False,H15,0.37,1,0
+RORA,centrilobular region hepatocyte,2.24,0.311,Cholesterol_byDHCR24,DHCR24,True,H5,2.538,0,3
+CXCL1,intrahepatic cholangiocyte,2.09,0.53,Q16570,ACKR1,False,H3,0.635,1,0
+APP,plasmacytoid dendritic cell,2.0,0.479,Q9HCM2,PLXNA4,False,H9,1.622,3,0
+LGALS9,conventional dendritic cell,1.97,0.232,P07237,P4HB,False,H3,0.286,2,0
+ADGRE2,Kupffer cell,1.87,0.233,integrin_aVb1_complex,ITGB1;ITGAV,True,H2,0.56,0,1
+EREG,monocyte,1.85,0.299,Q15303,ERBB4,False,H3,0.586,1,0
+AGRN,intrahepatic cholangiocyte,1.61,0.219,P13591,NCAM1,False,H2,2.03,2,0
+SEMA3F,endothelial cell of artery,1.55,0.262,O60462,NRP2,False,H9,0.522,1,0
+ADGRE5,monocyte,1.44,0.237,P08174,CD55,False,H10,1.114,1,1
+IGFBP3,vein endothelial cell,1.42,0.793,Q86XT9,TMEM219,False,H6,0.477,1,0
+PIGR,intrahepatic cholangiocyte,1.4,0.257,Q06481,APLP2,False,H14,1.436,1,0
+PPARA,centrilobular region hepatocyte,1.36,0.208,Dehydroepiandrosterone_bySTS,UBASH3B,True,H10,1.607,0,1
+PPIA,plasmacytoid dendritic cell,1.35,1.395,P35613,BSG,False,H15,0.745,1,0
+JAG1,vein endothelial cell,1.19,0.393,P15529,CD46,False,H2,0.465,2,0
+JAG2,vein endothelial cell,1.14,0.215,Q04721,NOTCH2,False,H9,0.203,1,0
+PSAP,vein endothelial cell,1.02,0.612,O60883,GPR37L1,False,H5,0.282,1,0
+TGM2,endothelial cell of artery,0.87,0.658,Q9Y653,ADGRG1,False,H15,0.433,1,0
+EFNB1,endothelial cell of artery,0.8,0.274,P54762,EPHB1,False,H2,0.541,2,0
+NR1H3,Kupffer cell,0.78,0.272,Desmosterol_byDHCR7,DHCR7,True,H3,0.43,0,1
+APLP2,monocyte,0.53,0.598,Q9HCM2,PLXNA4,False,H9,1.622,1,0
+SDC2,midzonal region hepatocyte,0.48,0.208,Q96PE1,ADGRA2,False,H4,0.25,1,0
+SDC1,midzonal region hepatocyte,0.47,0.37,Q96PE1,ADGRA2,False,H4,0.25,1,0
+SEMA6A,endothelial cell of pericentral hepatic sinusoid,0.46,0.21,PlexinA2_complex1,NRP1;PLXNA2,True,H3,0.361,0,1
+RELN,endothelial cell of pericentral hepatic sinusoid,0.45,0.218,Q14114,LRP8,False,H12,0.502,1,0
+EFNA1,endothelial cell of artery,0.35,0.257,P54756,EPHA5,False,H9,1.348,2,0
+NTN4,endothelial cell of pericentral hepatic sinusoid,0.33,0.318,Q16620,NTRK2,False,H13,2.278,2,0
+APOA1,midzonal region hepatocyte,0.12,3.309,O95477,ABCA1,False,H7,0.251,1,0
+EPHB4,endothelial cell of artery,0.08,0.264,P52799,EFNB2,False,H13,0.279,1,0
+VEGFA,intrahepatic cholangiocyte,0.05,0.207,O60462,NRP2,False,H9,0.522,2,0
+VTN,midzonal region hepatocyte,0.01,1.92,integrin_aVb1_complex,ITGB1;ITGAV,True,H2,0.56,0,1
+LRPAP1,macrophage,-0.05,0.207,Q99523,SORT1,False,H8,0.782,1,0
+TF,midzonal region hepatocyte,-0.18,1.819,P02786,TFRC,False,H11,0.456,2,0
