@@ -149,8 +149,9 @@ one donor per group and are treated as descriptive.
 
 ## Citation and archived data
 
-A frozen snapshot of each release is archived on Zenodo. Version 2.1.0 is citable
-as 10.5281/zenodo.24366145 (https://doi.org/10.5281/zenodo.24366145); version 2.0.0
+A frozen snapshot of each release is archived on Zenodo. Version 2.1.1 is citable
+as 10.5281/zenodo.24680710 (https://doi.org/10.5281/zenodo.24680710); version
+2.1.0 is citable as 10.5281/zenodo.24366145, and version 2.0.0
 is citable as 10.5281/zenodo.24283746. The all-versions concept DOI
 10.5281/zenodo.24283745 always resolves to the latest release. All source data come
 from public repositories named in `docs/data_sources.md`.
