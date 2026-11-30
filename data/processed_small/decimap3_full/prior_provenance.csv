@@ -1,0 +1,18 @@
+﻿path_id,parameter,value_point,lower,upper,unit,source_type,source_url,retrieval_date,notes
+P0193,Kd,,0.032,0.79,nM,experimental_database,https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=219,2026-11-30,IUPHAR pKd 9.1-10.5 换算
+P0193,Kd,,0.14,0.85,nM,literature,https://journals.physiology.org/doi/full/10.1152/physrev.00060.2009,2026-11-30,人体血管组织实测(冠脉/乳内/大隐/主动脉/肺动脉)
+P0193,Kd,0.6,,,nM,experimental_database,https://www.bindingdb.org/,2026-11-30,BindingDB 286 条 Ki 的 25 分位
+P0193,molecular_weight,2491.9,,,Da,derived,,2026-11-30,成熟 21 肽
+P0194,molecular_weight,2491.9,,,Da,derived,,2026-11-30,成熟 21 肽
+P0193,diffusion_coefficient_water,3.674e-09,,,m2/s,derived,,2026-11-30,Stokes-Einstein 计算
+P0194,diffusion_coefficient_water,3.674e-09,,,m2/s,derived,,2026-11-30,Stokes-Einstein 计算
+P0193,diffusion_coefficient_plasma,1.953e-09,,,m2/s,derived,,2026-11-30,血浆黏度校正
+P0194,diffusion_coefficient_plasma,1.953e-09,,,m2/s,derived,,2026-11-30,血浆黏度校正
+P0193,decay_length,,0.41,1.3,mm,derived,,2026-11-30,lambda=sqrt(D/k_deg)
+P0194,decay_length,,0.41,1.3,mm,derived,,2026-11-30,lambda=sqrt(D/k_deg)
+P0193,plasma_concentration,,0.1,0.4,pM,literature,https://journals.physiology.org/doi/full/10.1152/physrev.00060.2009,2026-11-30,健康循环 ET-1
+P0194,plasma_concentration,,0.1,0.4,pM,literature,https://journals.physiology.org/doi/full/10.1152/physrev.00060.2009,2026-11-30,健康循环 ET-1
+P0193,local_enrichment_factor,100.0,,,fold,literature,https://journals.sagepub.com/doi/10.1177/1753944714541511,2026-11-30,基底外侧分泌，局部比血浆高 100 倍
+P0194,local_enrichment_factor,100.0,,,fold,literature,https://journals.sagepub.com/doi/10.1177/1753944714541511,2026-11-30,基底外侧分泌，局部比血浆高 100 倍
+P0193,big_ET1_half_life,2.5,,,min,literature,,2026-11-30,前体血浆半衰期
+P0194,big_ET1_half_life,2.5,,,min,literature,,2026-11-30,前体血浆半衰期
