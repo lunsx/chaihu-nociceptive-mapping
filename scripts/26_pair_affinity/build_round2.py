@@ -49,6 +49,16 @@ CUR = [
   "Hafizi2006", "Kd/SPR", "TAM信号受体(PtdSer协同)", "GAS6-MERTK约9.7nM"),
  ("PGF-FLT1", "PGF|P17948", 0.17, 0.17, 0.25,
   "MDPI2020", "Kd", "VEGFR1 RTK(常作decoy)", "PGF-FLT1约170pM"),
+ ("IL1B-IL1R1", "IL1B|IL1_receptor", 1.0, 0.03, 1.0,
+  "PMC8915186/PNAS", "Kd", "IL1信号受体", "IL1β-IL1R1约0.1-1nM(早期20-50pM)"),
+ ("IL1B-IL1R2", "IL1B|IL1_receptor_inhibitor", 2.0, 2.0, 2.2,
+  "R&D/Semantic", "Kd", "诱饵受体(decoy)", "IL1β-IL1R2约2nM，decoy"),
+ ("PDGFB-PDGFR", "PDGFB|PDGFR_complex", 1.0, 0.5, 830.0,
+  "JBC1991/SciRep2020", "Kd", "RTK信号受体", "经典0.5-1nM，2020参考蛋白法420-830nM争议大"),
+ ("TNFSF14-LTBR", "TNFSF14|P36941", 1.3, 0.017, 126.0,
+  "PMC4777839", "Kd", "免疫共刺激受体", "LIGHT-LTBR 1.3nM(0.017-126)"),
+ ("VEGFA-NRP2", "VEGFA|O60462", 0.7, 0.7, 3.0,
+  "PMC6149436", "Kd", "共受体(非独立信号)", "VEGFA165-NRP2约0.7nM"),
 ]
 
 rows = []
