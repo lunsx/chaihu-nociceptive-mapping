@@ -1,7 +1,11 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
 f = pd.read_csv(D + "falsifier_results_updated.csv")
 f["key"] = f.ligand_symbol + "|" + f.receptor_partner
 f_i = f.set_index("key")

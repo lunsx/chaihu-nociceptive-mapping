@@ -1,14 +1,18 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 
 # ---------- 输入 ----------
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 ligands = reg[["ligand_ensembl", "ligand_symbol"]].drop_duplicates()
 print("候选配体数:", len(ligands))
 
-liver = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad")
+liver = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"))
 obs = liver.obs.reset_index(drop=True)
 present = [g for g in ligands["ligand_ensembl"] if g in liver.var.index]
 sym_of = dict(zip(ligands["ligand_ensembl"], ligands["ligand_symbol"]))
@@ -64,9 +68,9 @@ for t in ["PSC", "PBC"]:
     if t in mean_w:
         mean_w["logFC_" + t] = np.log2((mean_w[t] + 1e-3) /
                                        (mean_w["normal"] + 1e-3))
-out_mean = r"C:\dockwork\decimap\wp20_supply\ligand_supply_posterior.csv"
+out_mean = os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_posterior.csv")
 mean_w.to_csv(out_mean, index=False, encoding="utf-8-sig")
-post.to_csv(r"C:\dockwork\decimap\wp20_supply\ligand_supply_long.csv",
+post.to_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_long.csv"),
             index=False, encoding="utf-8-sig")
 
 # ---------- 留一 donor 方向稳定性（PSC vs normal）----------
@@ -97,7 +101,7 @@ for cell in dc_index["cell_type"].unique():
                           "n_lodo": len(signs),
                           "direction_consistent": consistent})
 stab = pd.DataFrame(stab_rows)
-out_stab = r"C:\dockwork\decimap\wp20_supply\lodo_direction_stability.csv"
+out_stab = os.path.join(str(PATHS["work"]), "wp20_supply", "lodo_direction_stability.csv")
 stab.to_csv(out_stab, index=False, encoding="utf-8-sig")
 
 # ---------- 诊断 ----------

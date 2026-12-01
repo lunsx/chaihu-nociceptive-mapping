@@ -1,15 +1,19 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp23_falsifier"
+OUT = os.path.join(str(PATHS["work"]), "wp23_falsifier")
 
 # ============ 主表（856 路径，含物理 final_tier）============
-cs = pd.read_csv(r"C:\dockwork\decimap\wp21_physical\circulation_score_refined.csv")
+cs = pd.read_csv(os.path.join(str(PATHS["work"]), "wp21_physical", "circulation_score_refined.csv"))
 
 # ============ 1. 供给侧：配体稳健标记 ============
-lodo = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\lodo_direction_stability.csv")
+lodo = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "lodo_direction_stability.csv"))
 lodo = lodo[["ligand_symbol", "cell_type", "direction_consistent"]]
-supply = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\ligand_supply_posterior.csv")
+supply = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_posterior.csv"))
 smerge = lodo.merge(supply, on=["ligand_symbol", "cell_type"], how="left")
 # 严格稳健：方向一致 + PSC≥0.1 + normal≥0.01
 smerge["strict_robust"] = (smerge.direction_consistent &
@@ -20,7 +24,7 @@ lig_supply = smerge.groupby("ligand_symbol").agg(
     max_logFC=("logFC_PSC", "max")).reset_index()
 
 # ============ 2. 响应侧：受体 DRG 可测标记 ============
-ra = pd.read_csv(r"C:\dockwork\decimap\wp22_response\receptor_abundance.csv")
+ra = pd.read_csv(os.path.join(str(PATHS["work"]), "wp22_response", "receptor_abundance.csv"))
 # 单蛋白受体按 receptor_partner；复合物受体的亚基已在 receptor_abundance 中以复合受体名登记
 rec_resp = ra.groupby("receptor_partner").agg(
     detectable=("zero_mrna_flag", lambda z: (~z).any()),
@@ -28,7 +32,7 @@ rec_resp = ra.groupby("receptor_partner").agg(
     max_protein=("protein_rel_median", "max")).reset_index()
 
 # ============ 3. 遗传锚点（prior_provenance，仅 EDN1 有锚点）============
-prior = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\prior_provenance.csv")
+prior = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "prior_provenance.csv"))
 anchored_lig = set(prior.loc[prior.iloc[:, 0].notna(),
                    prior.columns[0]])  # 占位，下面单独判断
 

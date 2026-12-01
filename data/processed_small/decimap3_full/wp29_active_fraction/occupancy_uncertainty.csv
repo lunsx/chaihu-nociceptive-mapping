@@ -1,0 +1,23 @@
+﻿ligand_receptor,ligand,receptor,active_band,f_low,f_high,theta_median,theta_lo95,theta_hi95,E20_median,E20_lo95,E20_hi95,original_theta,original_E20,note
+LCN2-SLC22A17,LCN2,SLC22A17,non_signaling,,,,,,,,,0.9829773229752863,0.004329366666666667,Non-signaling receptor (endocytic/decoy/co-receptor); not counted as a communication link.
+APOE-TREM2,APOE,TREM2,particle,0.1,0.5,0.8686,0.3702,0.9864,0.038,0.003,0.425,0.8377439555277637,0.04842053571428572,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+BMP10-ALK1,BMP10,ALK1,free,0.7,1.0,0.6769,0.5245,0.7993,0.119,0.063,0.227,0.6959954950109777,0.10919772727272728,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+GDF2-ALK1,GDF2,ALK1,free,0.7,1.0,0.4606,0.414,0.5016,0.293,0.248,0.354,0.5092869982025164,0.24088235294117646,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TGFB1-TGFBR2,TGFB1,TGFBR2,latent,0.05,0.3,0.0171,0.0023,0.1075,14.346,2.075,108.533,0.20480335305954772,0.9706831395348838,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+PDGFB-PDGFR,PDGFB,PDGFR,free,0.7,1.0,0.0082,0.0002,0.22,30.367,0.886,1021.969,0.1662439262903768,1.2538143382352944,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF13B-BCMA,TNFSF13B,BCMA,free,0.7,1.0,0.0011,0.0,0.0782,232.538,2.946,19400.727,0.07799538357374847,2.955317911714771,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF13B-TACI,TNFSF13B,TACI,free,0.7,1.0,0.0611,0.0382,0.0949,3.844,2.386,6.295,0.06645534093902862,3.5119248726655354,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF13-TACI,TNFSF13,TACI,free,0.7,1.0,0.0136,0.0042,0.0445,18.137,5.367,59.752,0.05388767222500042,4.389280000000001,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+GAS6-AXL,GAS6,AXL,cofactor,0.2,0.6,0.045,0.0085,0.1989,5.306,1.007,29.269,0.04887337353221198,4.8652597402597415,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+GAS6-TYRO3,GAS6,TYRO3,cofactor,0.2,0.6,0.0059,0.0026,0.0122,42.447,20.324,97.672,0.02388448594072304,10.217045454545458,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF13-BCMA,TNFSF13,BCMA,free,0.7,1.0,0.0522,0.0194,0.1399,4.541,1.537,12.663,0.022275286905695343,10.973200000000002,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+VEGFA-NRP2,VEGFA,NRP2,non_signaling,,,,,,,,,0.01808242626263276,13.575578291814946,Non-signaling receptor (endocytic/decoy/co-receptor); not counted as a communication link.
+CD40LG-CD40,CD40LG,CD40,free,0.7,1.0,0.0119,0.0033,0.0414,20.799,5.786,75.399,0.013080709325062367,18.86211340206186,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+GAS6-MERTK,GAS6,MERTK,cofactor,0.2,0.6,0.0231,0.0036,0.126,10.585,1.734,68.441,0.010483714502585187,23.59650974025974,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+PGF-FLT1,PGF,FLT1,non_signaling,,,,,,,,,0.005920886576099903,41.973406374502,Non-signaling receptor (endocytic/decoy/co-receptor); not counted as a communication link.
+TNFSF14-LTBR,TNFSF14,LTBR,free,0.7,1.0,0.0009,0.0,0.0572,286.851,4.12,19078.837,0.0011954746909260553,208.87195121951223,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF13B-BAFFR,TNFSF13B,BAFFR,free,0.7,1.0,0.001,0.0008,0.0012,249.174,213.716,299.437,0.0011776302241096293,212.0407470288625,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+FASLG-FAS,FASLG,FAS,free,0.7,1.0,0.0001,0.0,0.0002,3605.792,1471.05,8870.495,0.00016694505965110295,1497.248641304348,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+IL1B-IL1R1,IL1B,IL1R1,free,0.7,1.0,0.0003,0.0,0.0015,901.065,172.081,5020.052,5.4634714897846093e-05,4575.5952380952385,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+TNFSF10-DR4,TNFSF10,DR4,free,0.7,1.0,0.0,0.0,0.0,9110.462,7475.736,11386.979,2.9617294461029827e-05,8440.764094955492,"Active-fraction band is a mechanistic prior, not a measured free fraction."
+IL1B-IL1R2,IL1B,IL1R2,non_signaling,,,,,,,,,2.7318103707326847e-05,9151.190476190477,Non-signaling receptor (endocytic/decoy/co-receptor); not counted as a communication link.

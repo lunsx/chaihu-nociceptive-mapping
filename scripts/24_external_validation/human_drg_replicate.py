@@ -1,13 +1,17 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp24_external"
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 drg = pd.read_csv(
-    r"C:\dockwork\decimap\geo_external\GSE296776\GSE296776_Human_drg_Normalized_count.txt.gz",
+    os.path.join(str(PATHS["work"]), "geo_external", "GSE296776", "GSE296776_Human_drg_Normalized_count.txt.gz"),
     index_col=0)
 drg_mean = drg.mean(axis=1)
 
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv = f[f.survives_falsification].copy()
 
 def receptor_expr(ens_list, th):

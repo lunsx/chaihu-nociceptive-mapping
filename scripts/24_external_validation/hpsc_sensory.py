@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp24_external"
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 df = pd.read_csv(
-    r"C:\dockwork\decimap\geo_external\GSE307973\GSE307973_Processed_count_data.txt.gz",
+    os.path.join(str(PATHS["work"]), "geo_external", "GSE307973", "GSE307973_Processed_count_data.txt.gz"),
     sep="\t")
 df = df.set_index("Symbol")
 sample_cols = [c for c in df.columns if c.startswith("BW")]
@@ -29,7 +33,7 @@ logcpm = np.log1p(cpm)
 grp_mean = pd.DataFrame({t: logcpm[v].mean(axis=1) for t, v in groups.items()})
 
 # 存活受体验证
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv = f[f.survives_falsification]
 rows = []
 for _, r in surv.iterrows():

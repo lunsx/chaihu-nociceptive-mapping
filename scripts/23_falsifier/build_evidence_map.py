@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp23_falsifier"
+OUT = os.path.join(str(PATHS["work"]), "wp23_falsifier")
 f = pd.read_csv(OUT + r"\falsifier_results.csv")
 
 # 精简证据映射：每路径各维度判定 + 关键证据值

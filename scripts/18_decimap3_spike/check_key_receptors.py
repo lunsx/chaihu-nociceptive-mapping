@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad")
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"))
 sym2ens = {}
 for ens, sym in drg.var["hgnc_symbol"].items():
     if isinstance(sym, str):
@@ -41,6 +45,6 @@ summary = pd.DataFrame({
 })
 print("\n=== DRG 关键受体表达（按最大表达排序）===")
 print(summary.sort_values("max_cluster_expr", ascending=False).to_string())
-df.to_csv(r"C:\dockwork\decimap\key_receptor_cluster_expr.csv",
+df.to_csv(os.path.join(str(PATHS["work"]), "key_receptor_cluster_expr.csv"),
           encoding="utf-8-sig")
 print("\nsaved cluster matrix.")

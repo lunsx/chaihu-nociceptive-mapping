@@ -1,5 +1,8 @@
-import json
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
+import json
 import ssl
 import time
 import urllib.request
@@ -9,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 PROXY = "http://127.0.0.1:8902"
-RAW_DIR = r"C:\dockwork\decimap\wp21_physical\bindingdb_raw"
+RAW_DIR = os.path.join(str(PATHS["work"]), "wp21_physical", "bindingdb_raw")
 os.makedirs(RAW_DIR, exist_ok=True)
 
 ctx = ssl.create_default_context()
@@ -19,7 +22,7 @@ opener = urllib.request.build_opener(
     urllib.request.ProxyHandler({"https": PROXY, "http": PROXY}),
     urllib.request.HTTPSHandler(context=ctx))
 
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 
 # 单蛋白受体（可查 BindingDB）
 single = reg.loc[~reg["receptor_is_complex"],
@@ -96,7 +99,7 @@ for i, u in enumerate(single):
     time.sleep(0.5)
 
 summ = pd.DataFrame(summary_rows)
-out = r"C:\dockwork\decimap\wp21_physical\receptor_affinity_summary.csv"
+out = os.path.join(str(PATHS["work"]), "wp21_physical", "receptor_affinity_summary.csv")
 summ.to_csv(out, index=False, encoding="utf-8-sig")
 
 have = summ[summ["affinity_source"] != "none"]

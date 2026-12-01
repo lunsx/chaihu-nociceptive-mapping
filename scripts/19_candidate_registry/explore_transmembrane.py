@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-cpdb = r"C:\dockwork\decimap\cellphonedb-data\data"
+cpdb = os.path.join(str(PATHS["work"]), "cellphonedb-data", "data")
 prot = pd.read_csv(cpdb + r"\protein_input.csv")
 gene = pd.read_csv(cpdb + r"\gene_input.csv")
 

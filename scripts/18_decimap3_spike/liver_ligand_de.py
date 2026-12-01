@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 
-psc = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad")
+psc = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"))
 print("X type:", type(psc.X))
 X = psc.X
 if sp.issparse(X):
@@ -11,7 +15,7 @@ if sp.issparse(X):
 else:
     print("X max:", X.max())
 
-lr = pd.read_csv(r"C:\dockwork\decimap\lr_reference.csv")
+lr = pd.read_csv(os.path.join(str(PATHS["work"]), "lr_reference.csv"))
 lig_ens = lr["ligand_ensembl"].dropna().unique()
 present = [g for g in lig_ens if g in psc.var.index]
 print("measurable ligands:", len(present))
@@ -65,7 +69,7 @@ for full, tag in dis_map:
         piv["mean_" + tag] = piv[full]
 piv["mean_normal"] = piv["normal"]
 
-out = r"C:\dockwork\decimap\liver_ligand_disease_logFC.csv"
+out = os.path.join(str(PATHS["work"]), "liver_ligand_disease_logFC.csv")
 piv.to_csv(out, index=False, encoding="utf-8-sig")
 print("saved:", out, "rows:", len(piv))
 

@@ -1,7 +1,11 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp24_external"
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 sn_pct = pd.read_csv(OUT + r"\sn_pct.csv", index_col=0)
 cd_pct = pd.read_csv(OUT + r"\cd45_pct.csv", index_col=0)
 mouse_genes = set(sn_pct.index) | set(cd_pct.index)
@@ -15,7 +19,7 @@ def det(mg, pct_df, th):
         return False
     return pct_df.loc[mg].max() >= th
 
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv = f[f.survives_falsification]
 
 records = []

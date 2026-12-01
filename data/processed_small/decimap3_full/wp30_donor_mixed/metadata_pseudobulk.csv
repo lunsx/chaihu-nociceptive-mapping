@@ -1,0 +1,324 @@
+﻿sample,donor_id,disease,cell_type,n_cells
+C58||Kupffer cell,C58,normal,Kupffer cell,71
+C58||T cell,C58,normal,T cell,22
+C58||centrilobular region hepatocyte,C58,normal,centrilobular region hepatocyte,51
+C58||endothelial cell of artery,C58,normal,endothelial cell of artery,14
+C58||endothelial cell of pericentral hepatic sinusoid,C58,normal,endothelial cell of pericentral hepatic sinusoid,37
+C58||endothelial cell of periportal hepatic sinusoid,C58,normal,endothelial cell of periportal hepatic sinusoid,13
+C58||hepatocyte,C58,normal,hepatocyte,18
+C58||intrahepatic cholangiocyte,C58,normal,intrahepatic cholangiocyte,14
+C58||macrophage,C58,normal,macrophage,204
+C58||midzonal region hepatocyte,C58,normal,midzonal region hepatocyte,59
+C58||monocyte,C58,normal,monocyte,133
+C58||periportal region hepatocyte,C58,normal,periportal region hepatocyte,705
+C58||plasma cell,C58,normal,plasma cell,13
+C58||unknown,C58,normal,unknown,28
+"C59||CD4-positive, alpha-beta T cell",C59,normal,"CD4-positive, alpha-beta T cell",17
+"C59||CD8-positive, alpha-beta T cell",C59,normal,"CD8-positive, alpha-beta T cell",14
+C59||Kupffer cell,C59,normal,Kupffer cell,249
+C59||T cell,C59,normal,T cell,291
+C59||centrilobular region hepatocyte,C59,normal,centrilobular region hepatocyte,1037
+C59||endothelial cell of artery,C59,normal,endothelial cell of artery,13
+C59||endothelial cell of pericentral hepatic sinusoid,C59,normal,endothelial cell of pericentral hepatic sinusoid,227
+C59||endothelial cell of periportal hepatic sinusoid,C59,normal,endothelial cell of periportal hepatic sinusoid,37
+C59||fibroblast,C59,normal,fibroblast,34
+C59||hepatic pit cell,C59,normal,hepatic pit cell,43
+C59||hepatic stellate cell,C59,normal,hepatic stellate cell,39
+C59||hepatocyte,C59,normal,hepatocyte,45
+C59||intrahepatic cholangiocyte,C59,normal,intrahepatic cholangiocyte,90
+C59||macrophage,C59,normal,macrophage,40
+C59||mature B cell,C59,normal,mature B cell,75
+C59||midzonal region hepatocyte,C59,normal,midzonal region hepatocyte,764
+C59||monocyte,C59,normal,monocyte,55
+C59||natural killer cell,C59,normal,natural killer cell,45
+C59||periportal region hepatocyte,C59,normal,periportal region hepatocyte,4740
+C59||plasma cell,C59,normal,plasma cell,23
+C59||plasmacytoid dendritic cell,C59,normal,plasmacytoid dendritic cell,194
+C59||unknown,C59,normal,unknown,38
+C59||vein endothelial cell,C59,normal,vein endothelial cell,14
+C61||Kupffer cell,C61,normal,Kupffer cell,30
+C61||T cell,C61,normal,T cell,25
+C61||centrilobular region hepatocyte,C61,normal,centrilobular region hepatocyte,278
+C61||endothelial cell of pericentral hepatic sinusoid,C61,normal,endothelial cell of pericentral hepatic sinusoid,163
+C61||endothelial cell of periportal hepatic sinusoid,C61,normal,endothelial cell of periportal hepatic sinusoid,31
+C61||fibroblast,C61,normal,fibroblast,10
+C61||hepatic stellate cell,C61,normal,hepatic stellate cell,19
+C61||hepatocyte,C61,normal,hepatocyte,17
+C61||intrahepatic cholangiocyte,C61,normal,intrahepatic cholangiocyte,25
+C61||macrophage,C61,normal,macrophage,18
+C61||mature B cell,C61,normal,mature B cell,14
+C61||midzonal region hepatocyte,C61,normal,midzonal region hepatocyte,73
+C61||monocyte,C61,normal,monocyte,10
+C61||periportal region hepatocyte,C61,normal,periportal region hepatocyte,884
+C61||plasma cell,C61,normal,plasma cell,15
+C61||plasmacytoid dendritic cell,C61,normal,plasmacytoid dendritic cell,62
+C61||unknown,C61,normal,unknown,25
+"C63||CD4-positive, alpha-beta T cell",C63,normal,"CD4-positive, alpha-beta T cell",107
+"C63||CD8-positive, alpha-beta T cell",C63,normal,"CD8-positive, alpha-beta T cell",213
+C63||Kupffer cell,C63,normal,Kupffer cell,423
+C63||T cell,C63,normal,T cell,462
+C63||centrilobular region hepatocyte,C63,normal,centrilobular region hepatocyte,308
+C63||endothelial cell of artery,C63,normal,endothelial cell of artery,18
+C63||endothelial cell of pericentral hepatic sinusoid,C63,normal,endothelial cell of pericentral hepatic sinusoid,1072
+C63||endothelial cell of periportal hepatic sinusoid,C63,normal,endothelial cell of periportal hepatic sinusoid,73
+C63||fibroblast,C63,normal,fibroblast,200
+C63||hepatic pit cell,C63,normal,hepatic pit cell,182
+C63||hepatic stellate cell,C63,normal,hepatic stellate cell,560
+C63||hepatocyte,C63,normal,hepatocyte,339
+C63||intrahepatic cholangiocyte,C63,normal,intrahepatic cholangiocyte,182
+C63||macrophage,C63,normal,macrophage,48
+C63||mature B cell,C63,normal,mature B cell,104
+C63||midzonal region hepatocyte,C63,normal,midzonal region hepatocyte,175
+C63||monocyte,C63,normal,monocyte,55
+C63||natural killer cell,C63,normal,natural killer cell,158
+C63||periportal region hepatocyte,C63,normal,periportal region hepatocyte,6629
+C63||plasma cell,C63,normal,plasma cell,46
+C63||plasmacytoid dendritic cell,C63,normal,plasmacytoid dendritic cell,35
+C63||unknown,C63,normal,unknown,259
+C63||vein endothelial cell,C63,normal,vein endothelial cell,45
+C64||Kupffer cell,C64,normal,Kupffer cell,61
+C64||centrilobular region hepatocyte,C64,normal,centrilobular region hepatocyte,17
+C64||endothelial cell of pericentral hepatic sinusoid,C64,normal,endothelial cell of pericentral hepatic sinusoid,131
+C64||endothelial cell of periportal hepatic sinusoid,C64,normal,endothelial cell of periportal hepatic sinusoid,17
+C64||hepatic stellate cell,C64,normal,hepatic stellate cell,11
+C64||hepatocyte,C64,normal,hepatocyte,10
+C64||macrophage,C64,normal,macrophage,64
+C64||midzonal region hepatocyte,C64,normal,midzonal region hepatocyte,12
+C64||monocyte,C64,normal,monocyte,60
+C64||periportal region hepatocyte,C64,normal,periportal region hepatocyte,75
+C64||unknown,C64,normal,unknown,15
+C70||Kupffer cell,C70,normal,Kupffer cell,23
+C70||T cell,C70,normal,T cell,37
+C70||centrilobular region hepatocyte,C70,normal,centrilobular region hepatocyte,209
+C70||endothelial cell of pericentral hepatic sinusoid,C70,normal,endothelial cell of pericentral hepatic sinusoid,13
+C70||midzonal region hepatocyte,C70,normal,midzonal region hepatocyte,116
+C70||monocyte,C70,normal,monocyte,11
+C70||periportal region hepatocyte,C70,normal,periportal region hepatocyte,236
+C70||plasmacytoid dendritic cell,C70,normal,plasmacytoid dendritic cell,30
+"PBC001||CD4-positive, alpha-beta T cell",PBC001,primary biliary cholangitis,"CD4-positive, alpha-beta T cell",659
+"PBC001||CD8-positive, alpha-beta T cell",PBC001,primary biliary cholangitis,"CD8-positive, alpha-beta T cell",656
+PBC001||Kupffer cell,PBC001,primary biliary cholangitis,Kupffer cell,598
+PBC001||T cell,PBC001,primary biliary cholangitis,T cell,182
+PBC001||centrilobular region hepatocyte,PBC001,primary biliary cholangitis,centrilobular region hepatocyte,26
+PBC001||conventional dendritic cell,PBC001,primary biliary cholangitis,conventional dendritic cell,35
+PBC001||endothelial cell of artery,PBC001,primary biliary cholangitis,endothelial cell of artery,302
+PBC001||endothelial cell of pericentral hepatic sinusoid,PBC001,primary biliary cholangitis,endothelial cell of pericentral hepatic sinusoid,284
+PBC001||endothelial cell of periportal hepatic sinusoid,PBC001,primary biliary cholangitis,endothelial cell of periportal hepatic sinusoid,269
+PBC001||erythrocyte,PBC001,primary biliary cholangitis,erythrocyte,171
+PBC001||fibroblast,PBC001,primary biliary cholangitis,fibroblast,135
+PBC001||hepatic pit cell,PBC001,primary biliary cholangitis,hepatic pit cell,566
+PBC001||hepatic stellate cell,PBC001,primary biliary cholangitis,hepatic stellate cell,45
+PBC001||hepatocyte,PBC001,primary biliary cholangitis,hepatocyte,16
+PBC001||intrahepatic cholangiocyte,PBC001,primary biliary cholangitis,intrahepatic cholangiocyte,630
+PBC001||macrophage,PBC001,primary biliary cholangitis,macrophage,865
+PBC001||mast cell,PBC001,primary biliary cholangitis,mast cell,54
+PBC001||mature B cell,PBC001,primary biliary cholangitis,mature B cell,186
+PBC001||midzonal region hepatocyte,PBC001,primary biliary cholangitis,midzonal region hepatocyte,20
+PBC001||monocyte,PBC001,primary biliary cholangitis,monocyte,565
+PBC001||natural killer cell,PBC001,primary biliary cholangitis,natural killer cell,1152
+PBC001||neutrophil,PBC001,primary biliary cholangitis,neutrophil,191
+PBC001||periportal region hepatocyte,PBC001,primary biliary cholangitis,periportal region hepatocyte,142
+PBC001||plasma cell,PBC001,primary biliary cholangitis,plasma cell,131
+PBC001||plasmacytoid dendritic cell,PBC001,primary biliary cholangitis,plasmacytoid dendritic cell,19
+PBC001||unknown,PBC001,primary biliary cholangitis,unknown,494
+PBC001||vein endothelial cell,PBC001,primary biliary cholangitis,vein endothelial cell,115
+"PBC005||CD4-positive, alpha-beta T cell",PBC005,primary biliary cholangitis,"CD4-positive, alpha-beta T cell",937
+"PBC005||CD8-positive, alpha-beta T cell",PBC005,primary biliary cholangitis,"CD8-positive, alpha-beta T cell",730
+PBC005||Kupffer cell,PBC005,primary biliary cholangitis,Kupffer cell,463
+PBC005||T cell,PBC005,primary biliary cholangitis,T cell,104
+PBC005||centrilobular region hepatocyte,PBC005,primary biliary cholangitis,centrilobular region hepatocyte,51
+PBC005||conventional dendritic cell,PBC005,primary biliary cholangitis,conventional dendritic cell,23
+PBC005||endothelial cell of artery,PBC005,primary biliary cholangitis,endothelial cell of artery,155
+PBC005||endothelial cell of pericentral hepatic sinusoid,PBC005,primary biliary cholangitis,endothelial cell of pericentral hepatic sinusoid,83
+PBC005||endothelial cell of periportal hepatic sinusoid,PBC005,primary biliary cholangitis,endothelial cell of periportal hepatic sinusoid,181
+PBC005||erythrocyte,PBC005,primary biliary cholangitis,erythrocyte,18
+PBC005||fibroblast,PBC005,primary biliary cholangitis,fibroblast,127
+PBC005||hepatic pit cell,PBC005,primary biliary cholangitis,hepatic pit cell,1465
+PBC005||hepatic stellate cell,PBC005,primary biliary cholangitis,hepatic stellate cell,127
+PBC005||hepatocyte,PBC005,primary biliary cholangitis,hepatocyte,25
+PBC005||intrahepatic cholangiocyte,PBC005,primary biliary cholangitis,intrahepatic cholangiocyte,367
+PBC005||macrophage,PBC005,primary biliary cholangitis,macrophage,1061
+PBC005||mature B cell,PBC005,primary biliary cholangitis,mature B cell,473
+PBC005||monocyte,PBC005,primary biliary cholangitis,monocyte,674
+PBC005||natural killer cell,PBC005,primary biliary cholangitis,natural killer cell,1533
+PBC005||neutrophil,PBC005,primary biliary cholangitis,neutrophil,33
+PBC005||periportal region hepatocyte,PBC005,primary biliary cholangitis,periportal region hepatocyte,83
+PBC005||plasma cell,PBC005,primary biliary cholangitis,plasma cell,27
+PBC005||plasmacytoid dendritic cell,PBC005,primary biliary cholangitis,plasmacytoid dendritic cell,17
+PBC005||unknown,PBC005,primary biliary cholangitis,unknown,868
+PBC005||vein endothelial cell,PBC005,primary biliary cholangitis,vein endothelial cell,94
+"PSC005||CD4-positive, alpha-beta T cell",PSC005,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",556
+"PSC005||CD8-positive, alpha-beta T cell",PSC005,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",859
+PSC005||Kupffer cell,PSC005,primary sclerosing cholangitis,Kupffer cell,845
+PSC005||T cell,PSC005,primary sclerosing cholangitis,T cell,301
+PSC005||centrilobular region hepatocyte,PSC005,primary sclerosing cholangitis,centrilobular region hepatocyte,85
+PSC005||conventional dendritic cell,PSC005,primary sclerosing cholangitis,conventional dendritic cell,125
+PSC005||endothelial cell of artery,PSC005,primary sclerosing cholangitis,endothelial cell of artery,126
+PSC005||endothelial cell of pericentral hepatic sinusoid,PSC005,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,175
+PSC005||endothelial cell of periportal hepatic sinusoid,PSC005,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,82
+PSC005||erythrocyte,PSC005,primary sclerosing cholangitis,erythrocyte,68
+PSC005||fibroblast,PSC005,primary sclerosing cholangitis,fibroblast,136
+PSC005||hepatic pit cell,PSC005,primary sclerosing cholangitis,hepatic pit cell,365
+PSC005||hepatic stellate cell,PSC005,primary sclerosing cholangitis,hepatic stellate cell,90
+PSC005||hepatocyte,PSC005,primary sclerosing cholangitis,hepatocyte,22
+PSC005||intrahepatic cholangiocyte,PSC005,primary sclerosing cholangitis,intrahepatic cholangiocyte,153
+PSC005||macrophage,PSC005,primary sclerosing cholangitis,macrophage,961
+PSC005||mast cell,PSC005,primary sclerosing cholangitis,mast cell,19
+PSC005||mature B cell,PSC005,primary sclerosing cholangitis,mature B cell,474
+PSC005||midzonal region hepatocyte,PSC005,primary sclerosing cholangitis,midzonal region hepatocyte,25
+PSC005||monocyte,PSC005,primary sclerosing cholangitis,monocyte,594
+PSC005||natural killer cell,PSC005,primary sclerosing cholangitis,natural killer cell,322
+PSC005||neutrophil,PSC005,primary sclerosing cholangitis,neutrophil,61
+PSC005||periportal region hepatocyte,PSC005,primary sclerosing cholangitis,periportal region hepatocyte,132
+PSC005||plasma cell,PSC005,primary sclerosing cholangitis,plasma cell,91
+PSC005||unknown,PSC005,primary sclerosing cholangitis,unknown,372
+PSC005||vein endothelial cell,PSC005,primary sclerosing cholangitis,vein endothelial cell,68
+"PSC012||CD4-positive, alpha-beta T cell",PSC012,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",420
+"PSC012||CD8-positive, alpha-beta T cell",PSC012,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",1483
+PSC012||Kupffer cell,PSC012,primary sclerosing cholangitis,Kupffer cell,983
+PSC012||T cell,PSC012,primary sclerosing cholangitis,T cell,496
+PSC012||centrilobular region hepatocyte,PSC012,primary sclerosing cholangitis,centrilobular region hepatocyte,213
+PSC012||conventional dendritic cell,PSC012,primary sclerosing cholangitis,conventional dendritic cell,50
+PSC012||endothelial cell of artery,PSC012,primary sclerosing cholangitis,endothelial cell of artery,298
+PSC012||endothelial cell of pericentral hepatic sinusoid,PSC012,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,765
+PSC012||endothelial cell of periportal hepatic sinusoid,PSC012,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,291
+PSC012||erythrocyte,PSC012,primary sclerosing cholangitis,erythrocyte,59
+PSC012||fibroblast,PSC012,primary sclerosing cholangitis,fibroblast,617
+PSC012||hepatic pit cell,PSC012,primary sclerosing cholangitis,hepatic pit cell,231
+PSC012||hepatic stellate cell,PSC012,primary sclerosing cholangitis,hepatic stellate cell,281
+PSC012||hepatocyte,PSC012,primary sclerosing cholangitis,hepatocyte,180
+PSC012||intrahepatic cholangiocyte,PSC012,primary sclerosing cholangitis,intrahepatic cholangiocyte,180
+PSC012||macrophage,PSC012,primary sclerosing cholangitis,macrophage,1207
+PSC012||mast cell,PSC012,primary sclerosing cholangitis,mast cell,14
+PSC012||mature B cell,PSC012,primary sclerosing cholangitis,mature B cell,938
+PSC012||midzonal region hepatocyte,PSC012,primary sclerosing cholangitis,midzonal region hepatocyte,44
+PSC012||monocyte,PSC012,primary sclerosing cholangitis,monocyte,3138
+PSC012||natural killer cell,PSC012,primary sclerosing cholangitis,natural killer cell,248
+PSC012||neutrophil,PSC012,primary sclerosing cholangitis,neutrophil,481
+PSC012||periportal region hepatocyte,PSC012,primary sclerosing cholangitis,periportal region hepatocyte,289
+PSC012||plasma cell,PSC012,primary sclerosing cholangitis,plasma cell,233
+PSC012||plasmacytoid dendritic cell,PSC012,primary sclerosing cholangitis,plasmacytoid dendritic cell,18
+PSC012||unknown,PSC012,primary sclerosing cholangitis,unknown,1463
+PSC012||vein endothelial cell,PSC012,primary sclerosing cholangitis,vein endothelial cell,240
+"PSC014||CD4-positive, alpha-beta T cell",PSC014,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",116
+"PSC014||CD8-positive, alpha-beta T cell",PSC014,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",103
+PSC014||Kupffer cell,PSC014,primary sclerosing cholangitis,Kupffer cell,43
+PSC014||T cell,PSC014,primary sclerosing cholangitis,T cell,14
+PSC014||centrilobular region hepatocyte,PSC014,primary sclerosing cholangitis,centrilobular region hepatocyte,36
+PSC014||endothelial cell of artery,PSC014,primary sclerosing cholangitis,endothelial cell of artery,32
+PSC014||endothelial cell of pericentral hepatic sinusoid,PSC014,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,87
+PSC014||endothelial cell of periportal hepatic sinusoid,PSC014,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,45
+PSC014||fibroblast,PSC014,primary sclerosing cholangitis,fibroblast,42
+PSC014||hepatic pit cell,PSC014,primary sclerosing cholangitis,hepatic pit cell,70
+PSC014||hepatic stellate cell,PSC014,primary sclerosing cholangitis,hepatic stellate cell,91
+PSC014||intrahepatic cholangiocyte,PSC014,primary sclerosing cholangitis,intrahepatic cholangiocyte,22
+PSC014||macrophage,PSC014,primary sclerosing cholangitis,macrophage,139
+PSC014||mature B cell,PSC014,primary sclerosing cholangitis,mature B cell,13
+PSC014||midzonal region hepatocyte,PSC014,primary sclerosing cholangitis,midzonal region hepatocyte,45
+PSC014||monocyte,PSC014,primary sclerosing cholangitis,monocyte,69
+PSC014||natural killer cell,PSC014,primary sclerosing cholangitis,natural killer cell,37
+PSC014||periportal region hepatocyte,PSC014,primary sclerosing cholangitis,periportal region hepatocyte,37
+PSC014||plasma cell,PSC014,primary sclerosing cholangitis,plasma cell,52
+PSC014||unknown,PSC014,primary sclerosing cholangitis,unknown,33
+PSC014||vein endothelial cell,PSC014,primary sclerosing cholangitis,vein endothelial cell,20
+"PSC016||CD4-positive, alpha-beta T cell",PSC016,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",1005
+"PSC016||CD8-positive, alpha-beta T cell",PSC016,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",1328
+PSC016||Kupffer cell,PSC016,primary sclerosing cholangitis,Kupffer cell,1203
+PSC016||T cell,PSC016,primary sclerosing cholangitis,T cell,319
+PSC016||centrilobular region hepatocyte,PSC016,primary sclerosing cholangitis,centrilobular region hepatocyte,86
+PSC016||conventional dendritic cell,PSC016,primary sclerosing cholangitis,conventional dendritic cell,71
+PSC016||endothelial cell of artery,PSC016,primary sclerosing cholangitis,endothelial cell of artery,217
+PSC016||endothelial cell of pericentral hepatic sinusoid,PSC016,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,125
+PSC016||endothelial cell of periportal hepatic sinusoid,PSC016,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,68
+PSC016||erythrocyte,PSC016,primary sclerosing cholangitis,erythrocyte,11
+PSC016||fibroblast,PSC016,primary sclerosing cholangitis,fibroblast,116
+PSC016||hepatic pit cell,PSC016,primary sclerosing cholangitis,hepatic pit cell,1975
+PSC016||hepatic stellate cell,PSC016,primary sclerosing cholangitis,hepatic stellate cell,36
+PSC016||hepatocyte,PSC016,primary sclerosing cholangitis,hepatocyte,50
+PSC016||intrahepatic cholangiocyte,PSC016,primary sclerosing cholangitis,intrahepatic cholangiocyte,100
+PSC016||macrophage,PSC016,primary sclerosing cholangitis,macrophage,774
+PSC016||mast cell,PSC016,primary sclerosing cholangitis,mast cell,11
+PSC016||mature B cell,PSC016,primary sclerosing cholangitis,mature B cell,206
+PSC016||monocyte,PSC016,primary sclerosing cholangitis,monocyte,611
+PSC016||natural killer cell,PSC016,primary sclerosing cholangitis,natural killer cell,1703
+PSC016||neutrophil,PSC016,primary sclerosing cholangitis,neutrophil,123
+PSC016||periportal region hepatocyte,PSC016,primary sclerosing cholangitis,periportal region hepatocyte,108
+PSC016||plasma cell,PSC016,primary sclerosing cholangitis,plasma cell,66
+PSC016||plasmacytoid dendritic cell,PSC016,primary sclerosing cholangitis,plasmacytoid dendritic cell,20
+PSC016||unknown,PSC016,primary sclerosing cholangitis,unknown,1208
+PSC016||vein endothelial cell,PSC016,primary sclerosing cholangitis,vein endothelial cell,149
+"PSC018||CD4-positive, alpha-beta T cell",PSC018,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",135
+"PSC018||CD8-positive, alpha-beta T cell",PSC018,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",201
+PSC018||Kupffer cell,PSC018,primary sclerosing cholangitis,Kupffer cell,160
+PSC018||T cell,PSC018,primary sclerosing cholangitis,T cell,76
+PSC018||centrilobular region hepatocyte,PSC018,primary sclerosing cholangitis,centrilobular region hepatocyte,407
+PSC018||conventional dendritic cell,PSC018,primary sclerosing cholangitis,conventional dendritic cell,13
+PSC018||endothelial cell of artery,PSC018,primary sclerosing cholangitis,endothelial cell of artery,35
+PSC018||endothelial cell of pericentral hepatic sinusoid,PSC018,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,258
+PSC018||endothelial cell of periportal hepatic sinusoid,PSC018,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,61
+PSC018||fibroblast,PSC018,primary sclerosing cholangitis,fibroblast,17
+PSC018||hepatic pit cell,PSC018,primary sclerosing cholangitis,hepatic pit cell,272
+PSC018||hepatic stellate cell,PSC018,primary sclerosing cholangitis,hepatic stellate cell,29
+PSC018||hepatocyte,PSC018,primary sclerosing cholangitis,hepatocyte,11
+PSC018||intrahepatic cholangiocyte,PSC018,primary sclerosing cholangitis,intrahepatic cholangiocyte,29
+PSC018||macrophage,PSC018,primary sclerosing cholangitis,macrophage,157
+PSC018||mature B cell,PSC018,primary sclerosing cholangitis,mature B cell,12
+PSC018||midzonal region hepatocyte,PSC018,primary sclerosing cholangitis,midzonal region hepatocyte,403
+PSC018||monocyte,PSC018,primary sclerosing cholangitis,monocyte,73
+PSC018||natural killer cell,PSC018,primary sclerosing cholangitis,natural killer cell,98
+PSC018||neutrophil,PSC018,primary sclerosing cholangitis,neutrophil,12
+PSC018||periportal region hepatocyte,PSC018,primary sclerosing cholangitis,periportal region hepatocyte,294
+PSC018||plasma cell,PSC018,primary sclerosing cholangitis,plasma cell,39
+PSC018||plasmacytoid dendritic cell,PSC018,primary sclerosing cholangitis,plasmacytoid dendritic cell,11
+PSC018||unknown,PSC018,primary sclerosing cholangitis,unknown,93
+PSC018||vein endothelial cell,PSC018,primary sclerosing cholangitis,vein endothelial cell,12
+"PSC019||CD4-positive, alpha-beta T cell",PSC019,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",1429
+"PSC019||CD8-positive, alpha-beta T cell",PSC019,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",470
+PSC019||Kupffer cell,PSC019,primary sclerosing cholangitis,Kupffer cell,76
+PSC019||T cell,PSC019,primary sclerosing cholangitis,T cell,133
+PSC019||centrilobular region hepatocyte,PSC019,primary sclerosing cholangitis,centrilobular region hepatocyte,72
+PSC019||conventional dendritic cell,PSC019,primary sclerosing cholangitis,conventional dendritic cell,11
+PSC019||endothelial cell of pericentral hepatic sinusoid,PSC019,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,50
+PSC019||erythrocyte,PSC019,primary sclerosing cholangitis,erythrocyte,143
+PSC019||hepatic pit cell,PSC019,primary sclerosing cholangitis,hepatic pit cell,430
+PSC019||macrophage,PSC019,primary sclerosing cholangitis,macrophage,85
+PSC019||mature B cell,PSC019,primary sclerosing cholangitis,mature B cell,1821
+PSC019||monocyte,PSC019,primary sclerosing cholangitis,monocyte,394
+PSC019||natural killer cell,PSC019,primary sclerosing cholangitis,natural killer cell,1749
+PSC019||neutrophil,PSC019,primary sclerosing cholangitis,neutrophil,285
+PSC019||periportal region hepatocyte,PSC019,primary sclerosing cholangitis,periportal region hepatocyte,10
+PSC019||plasma cell,PSC019,primary sclerosing cholangitis,plasma cell,12
+PSC019||plasmacytoid dendritic cell,PSC019,primary sclerosing cholangitis,plasmacytoid dendritic cell,21
+PSC019||unknown,PSC019,primary sclerosing cholangitis,unknown,531
+"PSC024||CD4-positive, alpha-beta T cell",PSC024,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",58
+"PSC024||CD8-positive, alpha-beta T cell",PSC024,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",85
+PSC024||Kupffer cell,PSC024,primary sclerosing cholangitis,Kupffer cell,25
+PSC024||T cell,PSC024,primary sclerosing cholangitis,T cell,10
+PSC024||endothelial cell of pericentral hepatic sinusoid,PSC024,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,12
+PSC024||endothelial cell of periportal hepatic sinusoid,PSC024,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,10
+PSC024||hepatic pit cell,PSC024,primary sclerosing cholangitis,hepatic pit cell,65
+PSC024||macrophage,PSC024,primary sclerosing cholangitis,macrophage,24
+PSC024||mature B cell,PSC024,primary sclerosing cholangitis,mature B cell,18
+PSC024||monocyte,PSC024,primary sclerosing cholangitis,monocyte,25
+PSC024||natural killer cell,PSC024,primary sclerosing cholangitis,natural killer cell,85
+PSC024||neutrophil,PSC024,primary sclerosing cholangitis,neutrophil,16
+PSC024||unknown,PSC024,primary sclerosing cholangitis,unknown,12
+"PSC033||CD4-positive, alpha-beta T cell",PSC033,primary sclerosing cholangitis,"CD4-positive, alpha-beta T cell",45
+"PSC033||CD8-positive, alpha-beta T cell",PSC033,primary sclerosing cholangitis,"CD8-positive, alpha-beta T cell",72
+PSC033||Kupffer cell,PSC033,primary sclerosing cholangitis,Kupffer cell,90
+PSC033||centrilobular region hepatocyte,PSC033,primary sclerosing cholangitis,centrilobular region hepatocyte,62
+PSC033||endothelial cell of pericentral hepatic sinusoid,PSC033,primary sclerosing cholangitis,endothelial cell of pericentral hepatic sinusoid,25
+PSC033||endothelial cell of periportal hepatic sinusoid,PSC033,primary sclerosing cholangitis,endothelial cell of periportal hepatic sinusoid,16
+PSC033||hepatic pit cell,PSC033,primary sclerosing cholangitis,hepatic pit cell,68
+PSC033||hepatic stellate cell,PSC033,primary sclerosing cholangitis,hepatic stellate cell,13
+PSC033||hepatocyte,PSC033,primary sclerosing cholangitis,hepatocyte,15
+PSC033||intrahepatic cholangiocyte,PSC033,primary sclerosing cholangitis,intrahepatic cholangiocyte,16
+PSC033||macrophage,PSC033,primary sclerosing cholangitis,macrophage,90
+PSC033||mature B cell,PSC033,primary sclerosing cholangitis,mature B cell,16
+PSC033||midzonal region hepatocyte,PSC033,primary sclerosing cholangitis,midzonal region hepatocyte,96
+PSC033||monocyte,PSC033,primary sclerosing cholangitis,monocyte,262
+PSC033||natural killer cell,PSC033,primary sclerosing cholangitis,natural killer cell,51
+PSC033||neutrophil,PSC033,primary sclerosing cholangitis,neutrophil,19
+PSC033||periportal region hepatocyte,PSC033,primary sclerosing cholangitis,periportal region hepatocyte,110
+PSC033||plasma cell,PSC033,primary sclerosing cholangitis,plasma cell,14
+PSC033||unknown,PSC033,primary sclerosing cholangitis,unknown,86

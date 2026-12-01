@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
 f = pd.read_csv(D + "falsifier_results_updated.csv")
 r2 = pd.read_csv(D + "pair_affinity_round2.csv")
 

@@ -1,8 +1,12 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import anndata as ad
 import pandas as pd
 
-liver = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad", backed="r")
-lr = pd.read_csv(r"C:\dockwork\decimap\lr_reference.csv")
+liver = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"), backed="r")
+lr = pd.read_csv(os.path.join(str(PATHS["work"]), "lr_reference.csv"))
 
 # 配体 biotype
 bio = liver.var["feature_biotype"]

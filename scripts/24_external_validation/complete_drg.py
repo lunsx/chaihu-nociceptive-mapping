@@ -1,11 +1,14 @@
-import gzip
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
+import gzip
 import numpy as np
 import scipy.io
 import pandas as pd
 
-D = r"C:\dockwork\decimap\geo_external\GSE139103\extracted"
-OUT = r"C:\dockwork\decimap\wp24_external"
+D = os.path.join(str(PATHS["work"]), "geo_external", "GSE139103", "extracted")
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 groups = {"control": ["GSM4131028_CON", "GSM4131030_Con2"],
           "injured": ["GSM4131029_INJ", "GSM4131031_Inj2"]}
 
@@ -38,7 +41,7 @@ for gname, pres in groups.items():
             detected[g] = detected.get(g, 0) + cnt[i]
     pool[gname] = (detected, total)
 
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv = f[f.survives_falsification]
 rows = []
 for _, r in surv.iterrows():

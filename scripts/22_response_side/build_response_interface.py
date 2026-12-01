@@ -1,8 +1,12 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp22_response"
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+OUT = os.path.join(str(PATHS["work"]), "wp22_response")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 
 # 受体级（去重），保留分类
 rec = reg[["receptor_partner", "classification",

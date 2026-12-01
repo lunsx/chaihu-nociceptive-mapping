@@ -1,13 +1,18 @@
 # -*- coding: utf-8 -*-
+import os
+import sys
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
-OUT = r"C:/dockwork/decimap/wp26_pair_affinity/Supplementary_Materials.md"
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
+
+D = str(PATHS["work"] / "wp26_pair_affinity") + "/"
+OUT = str(PATHS["work"] / "wp26_pair_affinity" / "Supplementary_Materials.md")
 
 r2 = pd.read_csv(D + "pair_affinity_round2.csv")
 s9 = pd.read_csv(D + "pair_affinity_summary.csv")
 upd = pd.read_csv(D + "falsifier_results_updated.csv")
-base = r"C:/Users/Administrator/Desktop/草药/新选题_醋香附胁痛/计算分析/chaihu-nociceptive-mapping/data/processed_small/decimap3_full/"
+base = str(REPO_ROOT / "data" / "processed_small" / "decimap3_full") + "/"
 ts = pd.read_csv(base + "threshold_sensitivity.csv")
 
 en = {
@@ -54,8 +59,26 @@ tier_en = {
  "Tier3_数据不足(有配对Kd无血浆)": "Tier3, insufficient data (Kd but no plasma)",
  "Tier1_循环可达+供给稳健": "Tier1, circulation accessible, robust supply",
  "Tier1_循环可达(暂定)": "Tier1, circulation accessible (provisional)",
+ "Provisional_功能结合线索(无平衡结合Kd)": "Provisional functional-binding lead (no equilibrium binding Kd)",
  "Tier2_需局部富集": "Tier2, local enrichment",
 }
+
+# Physics-tier labels carried in the round2 pair-affinity table (baseline,
+# total-plasma caliber). Kept as an explicit map so a new tier label fails
+# loud below instead of silently falling back to a bare Chinese key.
+tier_phys_en = {
+ "Tier1": "Tier1",
+ "Tier2": "Tier2",
+ "Tier3局部": "Tier3 (local)",
+}
+
+unmapped = set()
+
+def map_label(table, mapping, value):
+    out = mapping.get(value, value)
+    if value not in mapping:
+        unmapped.add(f"{table}: {value!r}")
+    return out
 
 def md_table(df, cols, headers, fmts=None):
     fmts = fmts or {}
@@ -84,10 +107,10 @@ t1 = md_table(
     ["path_id", "ligand_receptor", "Kd_median_nM", "Kd_min", "Kd_max",
      "theta", "E20", "physics_tier", "receptor_class", "final_recommendation"],
     ["Path", "Ligand-Receptor", "Kd median (nM)", "Kd min (nM)", "Kd max (nM)",
-     "theta0", "E20", "Tier", "Receptor class", "Recommendation"],
-    fmts={"receptor_class": lambda v: en.get(v, v),
-          "final_recommendation": lambda v: rec_en.get(v, v),
-          "physics_tier": lambda v: "Tier3 (local)" if v == "Tier3局部" else v,
+     "theta0", "E20", "Baseline physical tier (total plasma)", "Receptor class", "Recommendation"],
+    fmts={"receptor_class": lambda v: map_label("receptor_class", en, v),
+          "final_recommendation": lambda v: map_label("final_recommendation", rec_en, v),
+          "physics_tier": lambda v: map_label("physics_tier", tier_phys_en, v),
           "theta": lambda v: f"{v:.4f}", "E20": lambda v: f"{v:.3g}",
           "Kd_median_nM": lambda v: f"{v:g}", "Kd_min": lambda v: f"{v:g}",
           "Kd_max": lambda v: f"{v:g}"})
@@ -107,7 +130,7 @@ t2 = md_table(
 vc = upd["updated_evidence_tier"].value_counts().reset_index()
 vc.columns = ["updated_evidence_tier", "n"]
 t3 = md_table(vc, ["updated_evidence_tier", "n"], ["Updated evidence tier", "Count"],
-              fmts={"updated_evidence_tier": lambda v: tier_en.get(v, v)})
+              fmts={"updated_evidence_tier": lambda v: map_label("updated_evidence_tier", tier_en, v)})
 
 # ---- Table S4 threshold ----
 t4 = md_table(
@@ -172,6 +195,8 @@ Each receptor was annotated by functional class so that high occupancy at a non-
 
 {t1}
 
+The "Baseline physical tier" column in Table S1 is computed from total plasma concentration without active-fraction (f_act) correction; the active-fraction-corrected occupancy and E20 are reported in Table S10, and the corrected band-sensitivity tier in Table S11. The two tier calibers are not directly comparable. A Table S1 baseline tier must not be used to promote a path to a principal candidate; promotion relies on the corrected estimates in Tables S10/S11 together with supply robustness.
+
 ## Table S2. First-round pair-specific affinities (9 paths)
 
 {t2}
@@ -203,3 +228,9 @@ with open(OUT, "w", encoding="utf-8") as f:
     f.write(doc)
 print("written:", OUT)
 print("unassigned count in Table S5:", len(remain))
+if unmapped:
+    print("WARNING: unmapped labels in supplementary tables:")
+    for u in sorted(unmapped):
+        print("  -", u)
+    sys.exit(1)
+print("all labels mapped; no unmapped labels in supplementary tables.")

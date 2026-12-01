@@ -1,7 +1,11 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 
 # ============ 前体加工登记表（经典肽系统，仅登记有把握的事实）============
 proc_reg = pd.DataFrame([

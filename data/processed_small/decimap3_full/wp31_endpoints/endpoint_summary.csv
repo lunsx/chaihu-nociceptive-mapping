@@ -1,0 +1,5 @@
+﻿endpoint,n_paths,assessable,assessable_pct,positive,positive_pct_of_assessable,note
+expression_replication,113,113,100.0,91.0,80.5,Detectability replication across human DRG / mouse sciatic nerve / hPSC sensory neuron.
+perturbation_injury_treatment_response,113,113,100.0,77.0,68.1,"Receptor-side response to TGF-beta stimulation, nerve injury, or disease/treatment; partial coverage only."
+spatial_proximity,113,0,0.0,,,Not assessable: no spatial dataset; cross-organ pair cannot be co-localized in one section.
+expression_method_consistency,113,91,80.5,36.0,31.9,Paths replicated in ALL three expression datasets (intersection); single-method replication not treated as consensus.

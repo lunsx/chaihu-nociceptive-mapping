@@ -5,6 +5,8 @@ Values in panel C are read from the tables, not typed in: for each ligand the
 figure prints the cell type with the highest percentage and that percentage, so
 the picture cannot drift away from the data behind it.
 """
+import os
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -14,8 +16,11 @@ import numpy as np
 import pandas as pd
 from matplotlib.gridspec import GridSpec
 
-ROOT = Path(r"C:\Users\Administrator\Desktop\草药\新选题_醋香附胁痛\计算分析")
-OUT = ROOT / "补强分析_20261114"
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS
+
+ROOT = PATHS["project_root"]
+OUT = PATHS["figures"]
 
 plt.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 7, "axes.linewidth": 0.6,
@@ -82,7 +87,7 @@ def panel_a(ax):
 
 
 def panel_b(ax):
-    d = pd.read_csv(Path(r"C:\dockwork\drg") / "drg_cluster_expression.csv")
+    d = pd.read_csv(PATHS["drg"] / "drg_cluster_expression.csv")
     rec = ["PTGER3", "PTGER1", "IL6ST", "IL6R", "CALCRL", "TACR1", "TRPV1", "NTRK1"]
     m = (d[d.gene.isin(rec)].pivot_table(index="cluster", columns="gene",
                                          values="pct_expressing").reindex(columns=rec))
@@ -109,7 +114,7 @@ def panel_b(ax):
 
 def panel_c(ax):
     d = pd.read_csv(ROOT / "human_sc" / "人源单细胞_细胞类型定位.csv")
-    drg = pd.read_csv(Path(r"C:\dockwork\drg") / "drg_cluster_expression.csv")
+    drg = pd.read_csv(PATHS["drg"] / "drg_cluster_expression.csv")
 
     def top_of(gene):
         s = d[d.gene == gene].sort_values("pct_expressing", ascending=False).iloc[0]

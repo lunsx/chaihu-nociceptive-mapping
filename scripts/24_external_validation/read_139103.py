@@ -1,9 +1,12 @@
-import gzip
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
+import gzip
 import scipy.io
 import pandas as pd
 
-D = r"C:\dockwork\decimap\geo_external\GSE139103\extracted"
+D = os.path.join(str(PATHS["work"]), "geo_external", "GSE139103", "extracted")
 samples = {"CON": "GSM4131028_CON", "INJ": "GSM4131029_INJ",
            "Con2": "GSM4131030_Con2", "Inj2": "GSM4131031_Inj2"}
 for tag, pre in samples.items():

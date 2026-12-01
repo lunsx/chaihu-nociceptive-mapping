@@ -1,8 +1,12 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
-OUT = r"C:\dockwork\decimap"
+OUT = str(PATHS["work"])
 
 # ---------- 物理常数 ----------
 K_B = 1.380649e-23      # Boltzmann, J/K

@@ -1,11 +1,15 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad")
-lr = pd.read_csv(r"C:\dockwork\decimap\lr_reference.csv")
-liver = pd.read_csv(r"C:\dockwork\decimap\liver_ligand_disease_logFC.csv")
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"))
+lr = pd.read_csv(os.path.join(str(PATHS["work"]), "lr_reference.csv"))
+liver = pd.read_csv(os.path.join(str(PATHS["work"]), "liver_ligand_disease_logFC.csv"))
 
 # 所有受体基因（展开复合物）
 rec_genes = set()
@@ -63,7 +67,7 @@ cand = merged[(merged["receptor_functional_expr"] > 0.2) &
               (merged["mean_PSC"] > 0.2)].copy()
 cand = cand.sort_values(["logFC_PSC", "receptor_functional_expr"],
                         ascending=False)
-out = r"C:\dockwork\decimap\candidate_paths.csv"
+out = os.path.join(str(PATHS["work"]), "candidate_paths.csv")
 cand.to_csv(out, index=False, encoding="utf-8-sig")
 print("\ncandidate path rows:", len(cand))
 print("unique ligands in candidates:",

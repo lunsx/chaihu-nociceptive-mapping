@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
 N = 30000
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 
 # ============ 1. 带先验的参数（全部有来源，见 G3/锚定报告）============
 # 成熟 ET-1/EDNRA Kd：0.03-0.85 nM

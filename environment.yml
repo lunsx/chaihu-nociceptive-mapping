@@ -1,32 +1,40 @@
-name: chaihu-nociceptive
+name: decimap3
 channels:
   - conda-forge
 dependencies:
+  # ---- DECIMAP 3.0 required (Python side; versions match the local snapshot 2026-12-01) ----
   - python=3.13
   - pandas=3.1.1
   - numpy=2.5.4
   - scipy=1.18.1
-  - statsmodels=0.15.0
-  - scikit-learn=1.9.1
-  - requests=2.34.2
-  - tqdm=4.70.1
-  - openpyxl=3.1.5
-  - scanpy=1.13.0
   - anndata=0.13.4
-  - python-igraph=1.0.0
-  - networkx=3.7
-  - harmonypy=0.0.6
-  - squidpy=1.6.0
-  - gseapy=1.3.2
-  - rdkit=2026.9.2
-  - meeko=0.8.0
-  - openmm=8.6.1
-  - openff-toolkit=0.18.0
-  - openmmforcefields=0.15.1
-  - mdtraj=1.11.2
-  - pdbfixer=1.12.0
   - matplotlib=3.11.2
-  - seaborn=0.13.2
+  - openpyxl=3.1.5
   - python-docx=1.2.0
-  - openbabel
-  # AutoDock Vina is installed as a standalone executable, not a conda package.
+  # R side is locked separately in scripts/30_donor_mixed/r_environment.md
+  # (R 4.6.2, Bioconductor 3.24, variancePartition 1.44.0, edgeR 5.0.0, Seurat 6.0.0).
+
+  # ---- Legacy v2.1.1 (formula docking / MD / chemistry / old single-cell) ----
+  # Not installed for a DECIMAP 3.0 reproduction. Kept commented here only to
+  # record the historical environment; uncomment only when rerunning legacy
+  # modules under scripts/01–17, 04_docking, 05_md_mmgbsa.
+  # - statsmodels=0.15.0
+  # - scikit-learn=1.9.1
+  # - requests=2.34.2
+  # - tqdm=4.70.1
+  # - scanpy=1.13.0
+  # - python-igraph=1.0.0
+  # - networkx=3.7
+  # - harmonypy=0.0.6
+  # - squidpy=1.6.0
+  # - gseapy=1.3.2
+  # - rdkit=2026.9.2
+  # - meeko=0.8.0
+  # - openmm=8.6.1
+  # - openff-toolkit=0.18.0
+  # - openmmforcefields=0.15.1
+  # - mdtraj=1.11.2
+  # - pdbfixer=1.12.0
+  # - seaborn=0.13.2
+  # - openbabel
+  # AutoDock Vina is a standalone executable, not a conda package.

@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 import numpy as np
 
-post_w = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\ligand_supply_posterior.csv")
-stab = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\lodo_direction_stability.csv")
-long = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\ligand_supply_long.csv")
+post_w = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_posterior.csv"))
+stab = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "lodo_direction_stability.csv"))
+long = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_long.csv"))
 
 m = stab.merge(post_w, on=["ligand_symbol", "cell_type", "logFC_PSC"], how="left")
 

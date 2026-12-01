@@ -5,17 +5,18 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "decimap"
 dynamic = ["version"]
-description = "De-circular, evidence-graded computational mapping for Chinese medicine formulas on a disease axis"
+description = "DECIMAP 3.0: falsifiable, physics-constrained computational framework for screening cross-organ cell-cell communication"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Fengkai Liu" }]
 keywords = [
-    "network pharmacology",
+    "cell-cell communication",
+    "receptor occupancy",
+    "falsification",
     "reproducibility",
     "computational methodology",
-    "pain sensitization",
-    "permutation test",
+    "single-cell analysis",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",

@@ -1,16 +1,20 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import anndata as ad
 import pandas as pd
 import numpy as np
 
 # ---------- 输入 ----------
-cpdb = r"C:\dockwork\decimap\cellphonedb-data\data"
+cpdb = os.path.join(str(PATHS["work"]), "cellphonedb-data", "data")
 prot = pd.read_csv(cpdb + r"\protein_input.csv")
 gene = pd.read_csv(cpdb + r"\gene_input.csv")
 comp = pd.read_csv(cpdb + r"\complex_input.csv")
-lr = pd.read_csv(r"C:\dockwork\decimap\lr_reference.csv")
+lr = pd.read_csv(os.path.join(str(PATHS["work"]), "lr_reference.csv"))
 
-liver = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad", backed="r")
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad", backed="r")
+liver = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"), backed="r")
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"), backed="r")
 
 # ---------- 可信分泌配体（secreted 且非 receptor）----------
 true_secreted = set(prot[(prot["secreted"]) & (~prot["receptor"])]["uniprot"])
@@ -64,7 +68,7 @@ reg = pd.DataFrame(rows).drop_duplicates(
     subset=["ligand_ensembl", "receptor_ensembl_list"]).reset_index(drop=True)
 reg.insert(0, "path_id", ["P{:04d}".format(i + 1) for i in range(len(reg))])
 
-out = r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv"
+out = os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv")
 reg.to_csv(out, index=False, encoding="utf-8-sig")
 
 # ---------- 诊断 ----------

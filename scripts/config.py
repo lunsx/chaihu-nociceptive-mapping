@@ -43,7 +43,13 @@ PATHS = {
     "dude_bench": DOCK_ROOT / "dude_bench",
     "masld": DOCK_ROOT / "masld",
     "psc": DOCK_ROOT / "psc",
+    "drg": DOCK_ROOT / "drg",
     "md": DOCK_ROOT / "md",
+    # Working cache for DECIMAP 3.0 intermediate tables and downloaded
+    # external GEO/HPA references (excluded from version control; set
+    # CHAIHU_DOCK_ROOT to relocate the local heavy-IO root).
+    "work": DOCK_ROOT / "decimap",
+    "geo_external": DOCK_ROOT / "decimap" / "geo_external",
     "healthy_liver": PROJECT_ROOT / "healthy_liver",
     "singlecell": PROJECT_ROOT / "singlecell",
     "vina": Path(os.environ.get("CHAIHU_VINA", DOCK_ROOT / "vina.exe")),

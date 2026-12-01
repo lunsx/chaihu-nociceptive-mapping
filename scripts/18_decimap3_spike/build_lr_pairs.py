@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-cpdb = r"C:\dockwork\decimap\cellphonedb-data\data"
+cpdb = os.path.join(str(PATHS["work"]), "cellphonedb-data", "data")
 inter = pd.read_csv(cpdb + r"\interaction_input.csv")
 gene = pd.read_csv(cpdb + r"\gene_input.csv")
 prot = pd.read_csv(cpdb + r"\protein_input.csv")
@@ -67,7 +71,7 @@ for _, r in lr.iterrows():
 lr_table = pd.DataFrame(rows).drop_duplicates(subset=["ligand_ensembl", "receptor_ensembl_list"])
 print("可映射 LR 对数:", len(lr_table))
 print("独立分泌配体数:", lr_table["ligand_ensembl"].nunique())
-out = r"C:\dockwork\decimap\lr_reference.csv"
+out = os.path.join(str(PATHS["work"]), "lr_reference.csv")
 lr_table.to_csv(out, index=False, encoding="utf-8-sig")
 print("已保存:", out)
 print(lr_table.head(10).to_string())

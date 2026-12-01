@@ -1,13 +1,16 @@
 # DRG 中 ECE 转化酶与 EDNRA/EDNRB 的共定位分析
 # 目的：验证"循环 big ET-1 可在 DRG 被局部 ECE 激活为成熟 ET-1"的酶学前提
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 
-DRG = r"C:\dockwork\drg\human_drg.h5ad"
-OUTDIR = r"C:\dockwork\decimap"
+DRG = os.path.join(str(PATHS["drg"]), "human_drg.h5ad")
+OUTDIR = str(PATHS["work"])
 GENES = ["ECE1", "ECE2", "MME", "EDN1", "EDNRA", "EDNRB"]
 
 

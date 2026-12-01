@@ -1,7 +1,11 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
-F = r"C:/dockwork/decimap/wp23_falsifier/falsifier_results.csv"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
+F = os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv")
 
 f = pd.read_csv(F)
 paths = f[(f.survives_falsification == True) & (f.evidence_tier == "Tier3_其他")].copy()

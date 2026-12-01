@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
 r = pd.read_csv(D + "pair_affinity_round2.csv").sort_values("E20")
 
 colors = {"Tier1": "#2c7fb8", "Tier2": "#f0a830", "Tier3局部": "#d9534f"}

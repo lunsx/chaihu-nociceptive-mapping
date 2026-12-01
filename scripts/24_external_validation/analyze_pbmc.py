@@ -1,10 +1,14 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp24_external"
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 avg = pd.read_csv(OUT + r"\pbmc_avg.csv", index_col=0)
 # 列名形如 B-cells|CONTROL-None（下划线被替换为连字符）
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv_ligs = sorted(f[f.survives_falsification].ligand_symbol.unique())
 main_ct = ["B-cells", "CD4+ T-cells", "CD8+ T-cells", "Monocytes", "NK cells"]
 conds = ["CONTROL--None", "PAH--None", "PAH--P5", "PAH--P5-M"]

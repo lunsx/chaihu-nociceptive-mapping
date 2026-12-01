@@ -1,3 +1,7 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import csv
 import json
 import time
@@ -66,7 +70,7 @@ for a in all_acts:
         })
 df = pd_sorted = sorted(rows, key=lambda x: (x["standard_type"],
                                              x["standard_value"]))
-out_csv = r"C:\dockwork\decimap\chembl_ednra_activities.csv"
+out_csv = os.path.join(str(PATHS["work"]), "chembl_ednra_activities.csv")
 with open(out_csv, "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
     w.writeheader()

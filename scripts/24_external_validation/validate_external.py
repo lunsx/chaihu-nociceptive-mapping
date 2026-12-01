@@ -1,7 +1,11 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp24_external"
+OUT = os.path.join(str(PATHS["work"]), "wp24_external")
 PCT_THRESH = 0.05  # 检测率阈值
 
 # ============ 读入小鼠坐骨神经 pseudobulk ============
@@ -22,7 +26,7 @@ def human_to_mouse(g):
     return m if m in mouse_genes else None
 
 # ============ 存活路径 ============
-f = pd.read_csv(r"C:\dockwork\decimap\wp23_falsifier\falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 surv = f[f.survives_falsification].copy()
 
 # 局部细胞类型（坐骨神经 sn 数据）

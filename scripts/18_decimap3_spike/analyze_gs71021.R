@@ -1,9 +1,12 @@
+# LEGACY v2.1.1 rat-chip spike analysis (affy/rat2302.db); NOT part of the
+# DECIMAP 3.0 liver-to-DRG pipeline. Retained for historical traceability.
 suppressPackageStartupMessages({
   library(affy)
   library(rat2302.db)
 })
 
-cel_dir <- "C:/dockwork/decimap/geo_gs71021"
+dock_root <- Sys.getenv("CHAIHU_DOCK_ROOT", unset = "C:/dockwork")
+cel_dir <- file.path(dock_root, "decimap", "geo_gs71021")
 cels <- list.files(cel_dir, pattern = "\\.CEL$", full.names = TRUE)
 raw <- ReadAffy(filenames = cels)
 eset <- rma(raw, verbose = FALSE)
@@ -46,7 +49,7 @@ do_de <- function(treat_name) {
 }
 
 de1 <- do_de("ET-1")
-write.csv(de1, "C:/dockwork/decimap/GSE71021_ET1_vs_control_DE.csv",
+write.csv(de1, file.path(dock_root, "decimap", "GSE71021_ET1_vs_control_DE.csv"),
           row.names = FALSE, fileEncoding = "UTF-8")
 
 cat("\n===== ET-1 vs control 全局响应 =====\n")

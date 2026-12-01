@@ -1,3 +1,7 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import time
 import json
 import urllib.parse
@@ -74,7 +78,7 @@ for r in out:
     print(f"\n{r['accession']} | {r['gdsType']} | n={r['n_samples']} | "
           f"{r['pubdate']}")
     print("  ", r["title"])
-with open(r"C:\dockwork\decimap\geo_endothelin_hits.json", "w",
+with open(os.path.join(str(PATHS["work"]), "geo_endothelin_hits.json"), "w",
           encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
 print("\nsaved geo_endothelin_hits.json")

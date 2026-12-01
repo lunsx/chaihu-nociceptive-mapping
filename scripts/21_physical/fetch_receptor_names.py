@@ -1,4 +1,7 @@
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import re
 import ssl
 import time
@@ -9,7 +12,7 @@ import io
 import pandas as pd
 
 PROXY = "http://127.0.0.1:8902"
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE

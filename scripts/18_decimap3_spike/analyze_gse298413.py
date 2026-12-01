@@ -1,12 +1,15 @@
 # GSE298413 目标基因表达分析（3 个 10x snRNA 样本：3M 成年、21M 老年 x2）
 # 先按 total UMI 过滤空液滴，再在真实核上量化 Edn1/Ednra/Ednrb 及 SGC/内皮/神经元 marker
 import os, gzip, tarfile
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 from scipy import sparse
 from scipy.io import mmread
 
-BASE = r"C:\dockwork\decimap\geo_gse298413"
+BASE = os.path.join(str(PATHS["work"]), "geo_gse298413")
 TAR = os.path.join(BASE, "GSE298413_RAW.tar")
 EXTRACT = os.path.join(BASE, "extracted")
 
@@ -70,7 +73,7 @@ def main():
             records.extend(stats_for(X, symbols, label, thr))
     df = pd.DataFrame(records, columns=["sample", "umi_threshold", "n_nuclei",
                                        "gene", "n_expressing", "pct_expressing", "mean_expr"])
-    out = os.path.join(r"C:\dockwork\decimap", "gse298413_gene_expression.csv")
+    out = os.path.join(str(PATHS["work"]), "gse298413_gene_expression.csv")
     df.to_csv(out, index=False)
     # 主阈值 500 打印
     print(df[df.umi_threshold == 500].to_string(index=False))

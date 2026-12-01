@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import json
 import re
 import numpy as np
 import pandas as pd
 
-d = json.load(open(r"C:\dockwork\decimap\bindingdb_ednra.json"))
+d = json.load(open(os.path.join(str(PATHS["work"]), "bindingdb_ednra.json")))
 aff = d["getLindsByUniprotsResponse"]["affinities"]
 
 
@@ -32,7 +36,7 @@ for a in aff:
         "doi": a["doi"],
     })
 df = pd.DataFrame(rows)
-df.to_csv(r"C:\dockwork\decimap\bindingdb_ednra.csv", index=False,
+df.to_csv(os.path.join(str(PATHS["work"]), "bindingdb_ednra.csv"), index=False,
           encoding="utf-8-sig")
 print("总记录:", len(df))
 

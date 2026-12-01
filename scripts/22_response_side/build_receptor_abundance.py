@@ -1,10 +1,14 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 
-OUT = r"C:\dockwork\decimap\wp22_response"
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad")
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+OUT = os.path.join(str(PATHS["work"]), "wp22_response")
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"))
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 
 # 基因 -> 列索引（优先 hgnc_symbol，回退 feature_name）
 sym_to_idx = {}

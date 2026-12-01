@@ -1,8 +1,12 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
-OUT = r"C:\dockwork\decimap\wp22_response"
+OUT = os.path.join(str(PATHS["work"]), "wp22_response")
 ab = pd.read_csv(OUT + r"\receptor_cluster_mrna.csv")
 
 # ============ mRNA -> 相对蛋白丰度（蒙特卡洛，不臆造绝对浓度）============

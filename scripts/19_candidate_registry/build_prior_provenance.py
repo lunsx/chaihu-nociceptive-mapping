@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 today = "2026-11-30"
 
 # 找 EDN1 相关路径
@@ -16,6 +20,7 @@ IU = "https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=219
 PR = "https://journals.physiology.org/doi/full/10.1152/physrev.00060.2009"
 SG = "https://journals.sagepub.com/doi/10.1177/1753944714541511"
 NJ = "https://www.nejm.org/doi/full/10.1056/NEJM199007053230106"
+HM = "https://pubmed.ncbi.nlm.nih.gov/7761628/"
 
 rows = []
 def add(paths, param, point, lo, hi, unit, stype, url, notes):
@@ -47,10 +52,14 @@ add(all_edn1_paths, "plasma_concentration", None, 0.1, 0.4, "pM",
 add(all_edn1_paths, "local_enrichment_factor", 100, None, None, "fold",
     "literature", SG, "基底外侧分泌，局部比血浆高 100 倍")
 add(all_edn1_paths, "big_ET1_half_life", 2.5, None, None, "min",
-    "literature", "", "前体血浆半衰期")
+    "assumed_prior", HM,
+    "假设先验（短肽清除半衰期量级，非 Big ET-1 实测值）。实测人体 Big ET-1(1-38) 血浆双相半衰期 "
+    "6.6±0.3 min（初始相）/23±1.4 min（晚相），Big ET-1 清除显著慢于成熟 ET-1"
+    "（Hemsén 等, Regul Pept 1995; PMID 7761628; DOI 10.1016/0167-0115(94)00119-i）。"
+    "2.5 min 假设值及下游衰减长度先验待按实测半衰期校准。")
 
 prov = pd.DataFrame(rows)
-out = r"C:\dockwork\decimap\wp19_registry\prior_provenance.csv"
+out = os.path.join(str(PATHS["work"]), "wp19_registry", "prior_provenance.csv")
 prov.to_csv(out, index=False, encoding="utf-8-sig")
 print("\n已填入锚点记录数:", len(prov))
 print(prov.groupby("parameter").size())

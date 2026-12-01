@@ -1,10 +1,14 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import anndata as ad
 import pandas as pd
 
 # backed 模式，不加载全量
-liver = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad", backed="r")
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad", backed="r")
-lr = pd.read_csv(r"C:\dockwork\decimap\lr_reference.csv")
+liver = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"), backed="r")
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"), backed="r")
+lr = pd.read_csv(os.path.join(str(PATHS["work"]), "lr_reference.csv"))
 
 print("=== liver var 字段 ===")
 print(list(liver.var.columns))

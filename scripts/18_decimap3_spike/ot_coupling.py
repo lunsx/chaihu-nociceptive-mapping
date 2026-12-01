@@ -1,10 +1,14 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 import anndata as ad
 import scipy.sparse as sp
 from scipy.optimize import linprog
 
-OUT = r"C:\dockwork\decimap"
+OUT = str(PATHS["work"])
 
 
 def type_mean_and_abundance(adata, gene_ens, group_col, subset=None):
@@ -65,8 +69,8 @@ def exact_ot(a, b, C):
     return res.x.reshape(n, m)
 
 
-psc = ad.read_h5ad(r"C:\dockwork\psc\psc_canonical.h5ad")
-drg = ad.read_h5ad(r"C:\dockwork\drg\human_drg.h5ad")
+psc = ad.read_h5ad(os.path.join(str(PATHS["psc"]), "psc_canonical.h5ad"))
+drg = ad.read_h5ad(os.path.join(str(PATHS["drg"]), "human_drg.h5ad"))
 
 edn1 = psc.var.index[psc.var["feature_name"] == "EDN1"][0]
 ednra = drg.var.index[drg.var["hgnc_symbol"] == "EDNRA"][0]

@@ -1,10 +1,15 @@
+# LEGACY early converter. The current build uses md_to_docx2.py (CLI:
+# `python md_to_docx2.py input.md output.docx`). Kept for traceability only.
+import os
 import re
+from pathlib import Path
 from docx import Document
 from docx.shared import Pt
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 
-SRC = r"C:\Users\Administrator\Desktop\草药\新选题_醋香附胁痛\计算分析\论文写作\Manuscript_DECIMAP3_CMPB.md"
-OUT = r"C:\Users\Administrator\Desktop\草药\新选题_醋香附胁痛\计算分析\论文写作\Manuscript_DECIMAP3_CMPB.docx"
+_repo = Path(__file__).resolve().parents[2]
+SRC = str(_repo / "manuscript" / "Manuscript_DECIMAP3_CMPB.md")
+OUT = str(_repo / "manuscript" / "Manuscript_DECIMAP3_CMPB.docx")
 
 lines = open(SRC, encoding="utf-8").read().split("\n")
 doc = Document()

@@ -1,0 +1,6 @@
+﻿path_id,ligand_symbol,receptor_partner,affinity_type,old_tier,new_tier,old_pair_E20,old_pair_theta,description
+P0495,PSAP,O15354,functional_potency,Tier1_循环可达(暂定),Provisional_功能结合线索(无平衡结合Kd),2.3113125,0.09760620775481321,PSAP-GPR37 (prosaptide fragment; EC50)
+P0496,PSAP,O60883,functional_potency,Tier1_循环可达(暂定),Provisional_功能结合线索(无平衡结合Kd),1.6509375,0.13151405556468848,PSAP-GPR37L1 (prosaptide fragment; EC50)
+P0511,RSPO3,Q9BXB1,functional_potency,Tier3_数据不足(有配对Kd无血浆),Tier3_数据不足(有配对Kd无血浆),,,RSPO3-LGR4 (EC50/Kd mixed; potency-dominant)
+P0512,RSPO3,O75473,functional_potency,Tier3_数据不足(有配对Kd无血浆),Tier3_数据不足(有配对Kd无血浆),,,RSPO3-LGR5 (EC50)
+P0513,RSPO3,Q9HBX8,functional_potency,Tier3_数据不足(有配对Kd无血浆),Tier3_数据不足(有配对Kd无血浆),,,RSPO3-LGR6 (IC50)

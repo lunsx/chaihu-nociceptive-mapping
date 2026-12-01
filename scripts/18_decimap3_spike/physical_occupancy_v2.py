@@ -1,8 +1,12 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
-OUT = r"C:\dockwork\decimap"
+OUT = str(PATHS["work"])
 N = 30000
 
 # ===== 真实参数（IUPHAR / 血管结合 / Physiol Rev）=====

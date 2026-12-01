@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
 N = 40000
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 
 # ============ 带先验参数（均有文献来源）============
 Kd = (10 ** rng.uniform(np.log10(0.03), np.log10(0.85), N)) * 1e-9      # M

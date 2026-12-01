@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
 pa = pd.read_csv(D + "pair_affinity_summary.csv")
-f = pd.read_csv(r"C:/dockwork/decimap/wp23_falsifier/falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 pa = pa.merge(f[["path_id", "c_plasma_M", "blood_source", "final_tier"]], on="path_id")
 
 def theta(c, kd):

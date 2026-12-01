@@ -1,6 +1,10 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-cand = pd.read_csv(r"C:\dockwork\decimap\candidate_paths.csv")
+cand = pd.read_csv(os.path.join(str(PATHS["work"]), "candidate_paths.csv"))
 
 # 配体级汇总：优先单蛋白受体（非复合物），取受体表达最高的 cluster
 rows = []
@@ -24,7 +28,7 @@ for lig, sub in cand.groupby("ligand_symbol"):
         "n_complex_receptors": n_complex_rec,
     })
 summary = pd.DataFrame(rows).sort_values("logFC_PSC", ascending=False)
-out = r"C:\dockwork\decimap\candidate_ligand_summary.csv"
+out = os.path.join(str(PATHS["work"]), "candidate_ligand_summary.csv")
 summary.to_csv(out, index=False, encoding="utf-8-sig")
 print("配体数:", len(summary))
 print(summary.to_string(index=False))

@@ -1,9 +1,13 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(20261130)
 N = 40000
-OUT = r"C:\dockwork\decimap"
+OUT = str(PATHS["work"])
 
 Kd_pM = 10 ** rng.uniform(np.log10(30), np.log10(1000), N)
 cn = 10 ** rng.uniform(np.log10(0.10), np.log10(0.40), N)

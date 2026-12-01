@@ -57,7 +57,7 @@ def _cmd_validate(args):
 def build_parser():
     parser = argparse.ArgumentParser(
         prog="decimap",
-        description="De-circular, evidence-graded computational mapping tools.",
+        description="Legacy v2.1.1 formula-benchmark tools (retained for historical record; not part of the DECIMAP 3.0 pipeline).",
     )
     parser.add_argument("--version", action="version", version=f"DECIMAP {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)

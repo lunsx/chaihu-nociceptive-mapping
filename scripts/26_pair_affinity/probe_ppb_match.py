@@ -1,11 +1,15 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import pandas as pd
 
-D = r"C:/dockwork/decimap/wp26_pair_affinity/"
+D = os.path.join(str(PATHS["work"]), "wp26_pair_affinity")
 ppb = pd.read_excel(D + "PPB-Affinity.xlsx")
 ppb["ln"] = ppb["Ligand Name"].astype(str).str.upper()
 ppb["rn"] = ppb["Receptor Name"].astype(str).str.upper()
 
-f = pd.read_csv(r"C:/dockwork/decimap/wp23_falsifier/falsifier_results.csv")
+f = pd.read_csv(os.path.join(str(PATHS["work"]), "wp23_falsifier", "falsifier_results.csv"))
 paths = f[(f.survives_falsification == True) & (f.evidence_tier == "Tier3_其他")].copy()
 
 # 名称别名关键词（基因符号/常见名），用于在 ppb 的 ligand/receptor 名称里做包含匹配

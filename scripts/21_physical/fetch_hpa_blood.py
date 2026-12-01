@@ -1,4 +1,7 @@
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import ssl
 import time
 import urllib.request
@@ -7,7 +10,7 @@ import io
 import pandas as pd
 
 PROXY = "http://127.0.0.1:8902"
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 CACHE = os.path.join(OUT, "hpa_tsv")
 os.makedirs(CACHE, exist_ok=True)
 ctx = ssl.create_default_context()
@@ -17,7 +20,7 @@ opener = urllib.request.build_opener(
     urllib.request.ProxyHandler({"https": PROXY, "http": PROXY}),
     urllib.request.HTTPSHandler(context=ctx))
 
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 genes = reg[["ligand_ensembl", "ligand_symbol"]].drop_duplicates(
     "ligand_ensembl").values.tolist()
 print("配体基因数:", len(genes))

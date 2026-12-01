@@ -1,10 +1,14 @@
+import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 sc = pd.read_csv(OUT + r"\circulation_accessibility_scoring.csv")
-lodo = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\lodo_direction_stability.csv")
-post = pd.read_csv(r"C:\dockwork\decimap\wp20_supply\ligand_supply_posterior.csv")
+lodo = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "lodo_direction_stability.csv"))
+post = pd.read_csv(os.path.join(str(PATHS["work"]), "wp20_supply", "ligand_supply_posterior.csv"))
 
 # EDN1 分层
 print("=== EDN1 路径分层 ===")

@@ -1,11 +1,14 @@
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from config import PATHS, REPO_ROOT
 import numpy as np
 import pandas as pd
 
-OUT = r"C:\dockwork\decimap\wp21_physical"
+OUT = os.path.join(str(PATHS["work"]), "wp21_physical")
 
 # ============ 数据加载 ============
-reg = pd.read_csv(r"C:\dockwork\decimap\wp19_registry\candidate_registry.csv")
+reg = pd.read_csv(os.path.join(str(PATHS["work"]), "wp19_registry", "candidate_registry.csv"))
 phys = pd.read_csv(OUT + r"\ligand_physical_features.csv")
 aff = pd.read_csv(OUT + r"\receptor_affinity_summary.csv")
 blood = pd.read_csv(OUT + r"\ligand_blood_concentration.csv")

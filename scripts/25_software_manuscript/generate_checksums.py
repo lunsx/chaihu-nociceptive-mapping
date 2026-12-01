@@ -1,13 +1,17 @@
 import hashlib
 import os
 import subprocess
+from pathlib import Path
 
-REPO = r"C:\Users\Administrator\Desktop\草药\新选题_醋香附胁痛\计算分析\chaihu-nociceptive-mapping"
-GIT = r"C:\Users\Administrator\AppData\Local\GitHubDesktop\app-3.5.8\resources\app\git\cmd\git.exe"
+# Repository root is located relative to this file
+# (scripts/25_software_manuscript/ -> repo root), not the local workstation.
+REPO = Path(__file__).resolve().parents[2]
+# Git executable: honour GIT_EXECUTABLE, otherwise rely on PATH `git`.
+GIT = os.environ.get("GIT_EXECUTABLE", "git")
 
-# 所有被 git 跟踪的文件（-z 不转义非 ASCII 文件名）
-res = subprocess.run([GIT, "-C", REPO, "ls-files", "-z"],
-                     capture_output=True, check=True)
+# All files tracked by git (-z does not escape non-ASCII filenames)
+res = subprocess.run([GIT, "-C", str(REPO), "ls-files", "-z"],
+                      capture_output=True, check=True)
 tracked = [p.decode("utf-8") for p in res.stdout.split(b"\x00") if p]
 
 def sha256(path):

@@ -1,6 +1,9 @@
 suppressPackageStartupMessages(library(Seurat))
-f <- r"(C:\dockwork\decimap\geo_external\GSE239592\GSE239592_UPMC_scRNA.rds)"
-out <- r"(C:\dockwork\decimap\wp24_external\pbmc)"
+# Local heavy-IO root; override with CHAIHU_DOCK_ROOT on another machine.
+dock_root <- Sys.getenv("CHAIHU_DOCK_ROOT", unset = "C:/dockwork")
+f <- file.path(dock_root, "decimap", "geo_external", "GSE239592",
+               "GSE239592_UPMC_scRNA.rds")
+out <- file.path(dock_root, "decimap", "wp24_external", "pbmc")
 x <- readRDS(f)
 assay_use <- "SCT"
 DefaultAssay(x) <- assay_use
