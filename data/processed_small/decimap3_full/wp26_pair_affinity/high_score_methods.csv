@@ -1,0 +1,13 @@
+method,target_flaw,journal_year,doi_or_url,core_idea,landability
+FastCCC,统计富集脆弱/端到端预测失败,Nat Commun 2025 16:11428,10.1038/s41467-025-66272-z,FFT卷积解析计算p值免置换+16评分模块+健康参考面板(19组织1600万细胞),可落地(PyPI fastccc)
+CausalCCC,共表达≠因果,Nucleic Acids Res 2025 (web server),https://miic.curie.fr/causalCCC.php,MIIC多变量信息因果网络重建，区分无向关联/推定因果/真正因果，接收任意L-R对,可落地(web server上传count+LR)
+SCILD,端到端预测失败/共表达≠因果,Commun Biol 2026,https://www.nature.com/articles/s42003-025,配体ERFC扩散衰减+竞争性L-R结合+浓度衰减+in silico敲除预测靶基因,理念佐证(空间法，我们非空间)
+stMLnet,共表达≠因果/端到端预测失败,Genome Res 2025 35:1400,https://genome.cshlp.org/content/35/6/1400,多层通讯+信号反馈环，扰动数据DLRC/AUPRC基准,可参考(R包)
+Celcomen,共表达≠因果/端到端预测失败,Nat Commun 2026,见Nat Commun cellular signalling networks,生成式GNN因果解耦，空间反事实建模组织对扰动响应,理念佐证
+GraphComm,共表达≠因果,Sci Rep 2025,https://www.nature.com/articles/s41598,图深度学习预测遗传/化学扰动引起的通讯变化,可参考
+pQTL-MR-colocalization,共表达≠因果,多刊2024-2025(PNAS/Mol Psychiatry),见报告引用,健康人cis-pQTL工具变量+MR+贝叶斯共定位(PP.H4>=0.8)+SMR/HEIDI区分多效与连锁,可落地(公开pQTL镜像)
+SigXTalk,跨方剂伪独立,Nat Commun 2026,见Nat Commun cellular signalling networks,超图量化经共享调控因子的CCC串扰,可参考
+Boltz-2-PPI警示,端到端预测失败(亲和力),arXiv 2025 2512.06592,https://arxiv.org/html/2512.06592,结构模型微调后PPI亲和力反不如序列模型，结构表征不适合亲和力回归,佐证优先实验Kd
+PPI-Graphomer,端到端预测失败(亲和力),2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC12042501,ESM2+ESM-IF1预训练+图transformer刻画结合界面热点,可参考(需结构)
+PCANN,端到端预测失败(亲和力),Proteins 2025,10.1002/prot.26821,ESM-2界面编码+GAT预测Kd，585异二聚体训练,可参考
+网络药理学批评,跨方剂伪独立/统计富集脆弱,Front Pharmacol 2026;Bentham CTM,10.3389/fphar.2026.1748478,数据库重叠致hub(AKT1/IL6/TNF)重复出现非机制收敛；拓扑中心性≠生物相关；chemical ghosts需暴露剂量,直接支撑去hub重暴露

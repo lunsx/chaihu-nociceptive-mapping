@@ -25,6 +25,17 @@ GEO FTP 基址：`https://ftp.ncbi.nlm.nih.gov/geo/series/<GSEnnn>/<GSE>/suppl/`
 | GSE296776 | GSE296nnn | GSE296776_Human_drg_Normalized_count.txt.gz | 1.4 MB |
 | GSE307973 | GSE307nnn | GSE307973_Processed_count_data.txt.gz | 1.3 MB |
 
+## WP26 配对亲和力原始数据（策展结果入 Git，原始文件本地留存）
+
+| 文件 | 说明 | 来源 |
+|---|---|---|
+| interactions.csv | IUPHAR/GtoPdb 相互作用（约 7.4 MB，读取须 skiprows=1） | https://www.guidetopharmacology.org/DATA/interactions.csv |
+| GtP_to_UniProt_mapping.csv | IUPHAR 到 UniProt 映射 | https://www.guidetopharmacology.org/DATA/GtP_to_UniProt_mapping.csv |
+| endogenous_ligand_pairings_all.csv | 内源配体配对 | https://www.guidetopharmacology.org/DATA/endogenous_ligand_pairings_all.csv |
+| PPB-Affinity.xlsx | 整合 PPI 亲和力（12062 条带 KD，1.38 MB） | https://raw.githubusercontent.com/Huatsing-Lau/PPB-Affinity-DataPrepWorkflow/main/processed_data/PPB-Affinity.xlsx |
+
+IUPHAR 下载页 https://www.guidetopharmacology.org/download.jsp（文件版本 2026.3.1，published 2026-10-12）。复合物最小映射原则见 https://www.guidetopharmacology.org/faq.jsp。MPAD 完整数据需填表单、download.jsp 链接已死，本轮未取得。
+
 ## 下载方式
 
 - 小文件可直接 curl（经代理加 `--proxy`，Windows 证书问题加 `--ssl-no-revoke`）。

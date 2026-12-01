@@ -1,0 +1,101 @@
+﻿ligand_symbol,PDB,Ligand Name,Receptor Name,KD(M),Affinity Method,Source
+CCL2,2BDN,MCP-1,11K2 scFv,8e-10,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,2.4e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,3.5e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,1e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,8.5e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,5e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,2.5e-09,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,1.7e-10,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,2.9e-07,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,6.1e-10,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,1.9e-10,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,3.9e-10,SPR,SKEMPI v2.0
+CCL2,2BDN,MCP-1,11K2 scFv,2.5e-10,SPR,SKEMPI v2.0
+CCL2,4DN4,antibody,c-c motif chemokine 2,3.8e-11,Unknown,SAbDab
+CCL2,4DN4,CNTO888 Fab,MCP-1,3.8e-11,,Affinity Benchmark v5.5
+CCL2,2NZ1,CC-Chemokine CCL2/MCP-1,Viral Chemokine Binding Protein M3,1.8e-08,,PDBbind v2020
+CCL2,4DN4,mcp-1 mutant P8A,anti-mcp-1 antibody fab cnto888,2.2e-11,,PDBbind v2020
+CCL2,4ZK9,"human C-C motif chemokine 2, CCL2",Orf chemokine binding protein,2.4e-10,,PDBbind v2020
+GDF2,4FAO,Extracellular domain of Activin receptor type-2B (ACVR2B),"Growth/differentiation factor 2 ligand, BMP9",2.164e-11,,PDBbind v2020
+IL18,4HJJ,antibody,interleukin-18,1.6e-10,Unknown,SAbDab
+IL18,2VXT,antibody,interleukin-18,5.33e-10,SPR,SAbDab
+IL18,2VXT,Murine reference antibody 125-2H Fab,Interleukin-18,5.33e-10,,Affinity Benchmark v5.5
+IL18,3WO3,Interleukin-18 receptor alpha,Interleukin-18,6.9e-08,,PDBbind v2020
+IL18,3WO4,Interleukin-18 receptor beta,Interleukin-18 and Interleukin-18 receptor alpha complex,1.5e-08,,PDBbind v2020
+IL18,4EEE,Interleukin 18 (IL18),"WT IL-18 Binding Protein, YLDV-IL18BP",2e-10,,PDBbind v2020
+IL18,4HJJ,Dual Variable Domain Immunoglobulin (DVD-Ig) Anti-IL12 Anti-IL18 DFab,Interleukin-18,1.6e-10,,PDBbind v2020
+IL1B,4G6J,antibody,interleukin-1 beta,4.1e-09,SPR,SAbDab
+IL1B,4G6M,antibody,interleukin-1 beta,2.9e-10,SPR,SAbDab
+IL1B,5BVP,antibody,interleukin-1 beta,3.05e-11,SPR,SAbDab
+IL1B,4G6J,Canakinumab antibody fragment,Interleukin-1 beta,4.1e-09,,Affinity Benchmark v5.5
+IL1B,4G6M,Gevokizumab antibody fragment,Interleukin-1 beta,2.9e-10,,Affinity Benchmark v5.5
+IL1B,5BVP,human Interleukin-1 beta	,"canakinumab, a human monoclonal antibody neutralizing IL-1 beta",3.05e-11,,PDBbind v2020
+PDGFB,4QCI,antibody,platelet-derived growth factor subunit b,2.8e-11,SPR,SAbDab
+PDGFB,4QCI,antibody,platelet-derived growth factor subunit b,2.8e-11,SPR,SAbDab
+PDGFB,4QCI,"Platelet-derived growth factor subunit B, PDGF-BB","anti-PDGF-BB antibody, MOR8457-Fab",2.8e-11,,PDBbind v2020
+PDGFB,4QCI,"Platelet-derived growth factor subunit B, PDGF-BB","anti-PDGF-BB antibody, MOR8457-Fab",2.8e-11,,PDBbind v2020
+TGFB1,4KV5,scFv GC1009 FAB,Transforming growth factor beta-1 (TGF beta-1),1.7e-09,,PDBbind v2020
+TGFB1,4KV5,scFv GC1009 FAB,Transforming growth factor beta-1 (TGF beta-1),1.7e-09,,PDBbind v2020
+TGFB3,3EO1,antibody,transforming growth factor beta-3,2.5e-10,Other,SAbDab
+TGFB3,3EO1,antibody,transforming growth factor beta-3,2.5e-10,Other,SAbDab
+TGFB3,3EO1,antibody,transforming growth factor beta-3,2.5e-10,Other,SAbDab
+TGFB3,3EO1,antibody,transforming growth factor beta-3,2.5e-10,Other,SAbDab
+TGFB3,2PJY,TGF-beta receptor type-1/2,Transforming growth factor beta-3,5e-07,,PDBbind v2020
+FASLG,4J6G,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT",1.63e-08,,PDBbind v2020
+FASLG,4KGG,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT mutant 2",1.53e-07,,PDBbind v2020
+FASLG,4KGQ,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT mutant 1",3.6e-08,,PDBbind v2020
+TNFSF10,1ZA3,antibody,tumor necrosis factor receptor superfamily member 10b,3.4e-08,SPR,SAbDab
+TNFSF10,2H9G,antibody,tumor necrosis factor receptor superfamily member 10bprecursor ,5e-09,SPR,SAbDab
+TNFSF10,1ZA3,antibody,tumor necrosis factor receptor superfamily member 10b,3.4e-08,SPR,SAbDab
+TNFSF10,2H9G,antibody,tumor necrosis factor receptor superfamily member 10bprecursor ,5e-09,SPR,SAbDab
+TNFSF10,4OD2,antibody,tumor necrosis factor receptor superfamily member 10b,9.2e-10,Other,SAbDab
+TNFSF10,4I9X,death receptor TRAIL-R2,human cytomegalovirus glycoprotein UL141,5.96e-09,,PDBbind v2020
+TNFSF13,2HFG,antibody,tumor necrosis factor receptor superfamily member 13c,6e-10,SPR,SAbDab
+TNFSF13,1XU1,TNF domain of APRIL,TNFR 13B TACI CRD2 domain,6.4e-09,,Affinity Benchmark v5.5
+TNFSF13,5Y9J,"Tumor necrosis factor ligand superfamily member 13B, BAFF",belimumab,9.95e-10,,PDBbind v2020
+TNFSF13B,1OQE,sTALL-1,eBAFF-R,1.09e-07,,PDBbind v2020
+TNFSF13B,5Y9J,"Tumor necrosis factor ligand superfamily member 13B, BAFF",belimumab,9.95e-10,,PDBbind v2020
+TNFSF14,2AW2,Tumor necrosis factor receptor superfamily member 14   ,B and T lymphocyte attenuator   ,2.5e-08,,PDBbind v2020
+TNFSF14,2AW2,Tumor necrosis factor receptor superfamily member 14   ,B and T lymphocyte attenuator   ,2.5e-08,,PDBbind v2020
+TNFSF14,3P8M,General control protein GCN4 ,"DYNEIN LIGHT CHAIN 2, CYTOPLASMIC",7e-09,,PDBbind v2020
+TNFSF14,4J6G,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT",1.63e-08,,PDBbind v2020
+TNFSF14,4KGG,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT mutant 2",1.53e-07,,PDBbind v2020
+TNFSF14,4KGQ,"Tumor necrosis factor receptor superfamily member 6B, DCR3 TR6","Tumor necrosis factor ligand superfamily member 14, HVEML LIGHT mutant 1",3.6e-08,,PDBbind v2020
+TNFSF14,4YVQ,"Protein FLUORESCENT IN BLUE LIGHT, FLU-TPR domain",C-terminal Region of GluTR,2.03e-06,,PDBbind v2020
+TNFSF14,5CX3,"FYVE and coiled-coil domain-containing protein 1, FYCO1 LIR","Microtubule-associated proteins 1A/1B light chain 3A, LC3A",5.4e-07,,PDBbind v2020
+TNFSF14,5SY8,10E8 EPITOPE SCAFFOLD T117v2,10E8 Fab light chain mutant 1,1.12e-11,,PDBbind v2020
+TNFSF14,5T29,10E8 EPITOPE SCAFFOLD T117v2,10E8 Fab light chain mutant 3,3.79e-10,,PDBbind v2020
+TNFSF14,5T5B,10E8 EPITOPE SCAFFOLD T117v2,10E8 Fab light chain mutant 5,1.23e-10,,PDBbind v2020
+TNFSF14,5T5B,10E8 EPITOPE SCAFFOLD T117v2,10E8 Fab light chain mutant 5,1.23e-10,,PDBbind v2020
+TNFSF14,5TFW,10E8 EPITOPE SCAFFOLD T117v2,10E8 Fab light chain mutant 2,1.64e-11,,PDBbind v2020
+TNFSF14,5VT9,Myosin-A,Myosin light chain TgMLC1,1e-08,,PDBbind v2020
+TNFSF14,5W9A,"Microtubule-associated proteins 1A/1B light chain 3B, LC3B (2-119)","Tripartite motif-containing protein 5	, RhT5 (88-296) E120K/R121D",0.000103,,PDBbind v2020
+TNFSF14,5YIS,"Ankyrin-2, AnkB","Microtubule-associated proteins 1A/1B light chain 3B, LC3B",4.2e-09,,PDBbind v2020
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,3P9W,antibody,vascular endothelial growth factor a,1.6e-08,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,2FJH,antibody,vascular endothelial growth factor a,3.8e-09,SPR,SAbDab
+VEGFA,2FJG,antibody,vascular endothelial growth factor a,2e-08,SPR,SAbDab
+VEGFA,2FJH,antibody,vascular endothelial growth factor a,3.8e-09,SPR,SAbDab
+VEGFA,4ZFF,antibody,vascular endothelial growth factor a,5e-09,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,1TZI,antibody,vascular endothelial growth factor a,1e-08,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,2FJG,antibody,vascular endothelial growth factor a,2e-08,SPR,SAbDab
+VEGFA,4ZFF,antibody,vascular endothelial growth factor a,5e-09,SPR,SAbDab
+VEGFA,3P9W,antibody,vascular endothelial growth factor a,1.6e-08,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,1TZH,antibody,vascular endothelial growth factor a,1.8e-09,SPR,SAbDab
+VEGFA,1TZH,antibody,vascular endothelial growth factor a,1.8e-09,SPR,SAbDab
+VEGFA,3P9W,antibody,vascular endothelial growth factor a,1.6e-08,SPR,SAbDab
+VEGFA,3P9W,antibody,vascular endothelial growth factor a,1.6e-08,SPR,SAbDab
+VEGFA,2QR0,antibody,vascular endothelial growth factor a,7.8e-09,SPR,SAbDab
+VEGFA,4ZFF,"Vascular endothelial growth factor A, VEGF",Dual-acting Fab 5A12,5e-09,,PDBbind v2020
+VEGFA,4ZFF,"Vascular endothelial growth factor A, VEGF",Dual-acting Fab 5A12,5e-09,,PDBbind v2020
+VEGFA,5O4E,Vascular endothelial growth factor A (VEGF),heterodimeric Fcab JanusCT6,3.9e-09,,PDBbind v2020
+VEGFB,2VWE,antibody,vascular endothelial growth factor b,1.14e-10,SPR,SAbDab
+VEGFB,2VWE,antibody,vascular endothelial growth factor b,1.14e-10,SPR,SAbDab
+LCN2,3BX7,Lipocalin 2,CTLA-4 extracellular domain,9e-09,,Affinity Benchmark v5.5
