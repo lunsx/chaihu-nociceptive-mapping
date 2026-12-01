@@ -36,6 +36,10 @@ GEO FTP 基址：`https://ftp.ncbi.nlm.nih.gov/geo/series/<GSEnnn>/<GSE>/suppl/`
 
 IUPHAR 下载页 https://www.guidetopharmacology.org/download.jsp（文件版本 2026.3.1，published 2026-10-12）。复合物最小映射原则见 https://www.guidetopharmacology.org/faq.jsp。MPAD 完整数据需填表单、download.jsp 链接已死，本轮未取得。
 
+### WP26 round2 定向文献 Kd（无新增大文件）
+
+`pair_affinity_round2.csv` 的 17 条 Kd 来自逐篇公开文献（JBC 2015、Atagi 2013、BLI 2021、Goto 2026、Nat Commun、PMC3431715、Hafizi 2006、PNAS 2017、MDPI 2020 等），具体出处、assay 与 Kd 区间逐行登记在该 CSV 的 sources/assay/caveat 列。ANXA1-FPR3 无 FPR3 特异 Kd、CCL28-CCR10 仅有功能实验无绝对 Kd，均不填值。
+
 ## 下载方式
 
 - 小文件可直接 curl（经代理加 `--proxy`，Windows 证书问题加 `--ssl-no-revoke`）。
