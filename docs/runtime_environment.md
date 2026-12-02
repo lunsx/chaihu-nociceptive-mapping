@@ -68,7 +68,10 @@ torch-cluster/scatter/sparse/spline-conv (+pt113cpu), e3nn 0.5.1, fair-esm
 - P2Rank distributions and their source tarballs are stored under the local
   docking work root; they are not redistributed in git.
 - The `spyrmsd` implementation used for RMSD is the copy bundled inside the
-  DiffDock source tree, not a separately installed package.
+  DiffDock source tree, not a separately installed package. On 2026-12-02 a
+  standalone `spyrmsd` 0.9.0 (with `rustworkx` 0.18.1) was additionally pip-installed
+  so the legacy `16_pocket_validation` import resolves; it is not part of the stack
+  that produced the reported 3.0 results.
 
 ## 4. Model checkpoints and language-model files
 

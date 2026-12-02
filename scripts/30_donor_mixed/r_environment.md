@@ -28,6 +28,9 @@ the 3.0 mixed-model or external-validation results.
 | lme4 | 2.1-0 | available; not called by the 3.0 scripts |
 | ashr | 2.2-63 | available; not called by the 3.0 scripts |
 | dreamlet | 1.12.0 | later single-cell extension; not loaded in this analysis |
+| coloc | 5.2.3 | optional CRAN (installed 2026-12-02) for legacy MR colocalisation cross-check only; the 3.0 coloc step runs the local Python `coloc.py` (`coloc_abf`), not this R package |
+| HGNChelper | 0.8.16 | optional CRAN; accompanies `coloc`; not loaded by the 3.0 scripts |
+| susieR | 0.14.2 | CRAN dependency of `coloc`; optional, not loaded by the 3.0 scripts |
 
 ## Reproduce the R environment
 

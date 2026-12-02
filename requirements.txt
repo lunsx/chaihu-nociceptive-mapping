@@ -42,6 +42,20 @@ python-docx==1.2.0
 # mdtraj==1.11.2
 # pdbfixer==1.12.0
 
+# Optional legacy packages actually provisioned and import-verified on the
+# 3.0 sandbox Python on 2026-12-02. They serve legacy modules only (07 spatial,
+# 16 pocket validation) and are NOT required to reproduce the 3.0 results:
+#   squidpy==1.8.4        (07_singlecell_spatial; resolves the spatialdata /
+#                          geopandas / dask stack; note this supersedes the
+#                          historical pin 1.6.0 recorded above)
+#   spyrmsd==0.9.0        (16_pocket_validation; symmrmsd)
+#   rustworkx==0.18.1     (spyrmsd dependency)
+#   decimap==2.1.1        (local src/ package, installed editable; legacy
+#                          formula benchmark/degree-aware/simulation only)
+# Provisioning these does not rerun any legacy analysis: the spatial slices,
+# docking poses and MR summary statistics those modules consume are not
+# present locally and several upstream sources remain credential-gated.
+
 # External executables (NOT pip-installable here, install separately):
 #   AutoDock Vina 1.2.7  -> standalone vina.exe
 #   Open Babel           -> obabel.exe

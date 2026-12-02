@@ -37,4 +37,7 @@ dependencies:
   # - pdbfixer=1.12.0
   # - seaborn=0.13.2
   # - openbabel
+  # Optional legacy packages provisioned & import-verified on 2026-12-02
+  # (legacy modules only; NOT part of the 3.0 reproduction): squidpy=1.8.4,
+  # spyrmsd=0.9.0, rustworkx=0.18.1, plus the local editable decimap=2.1.1.
   # AutoDock Vina is a standalone executable, not a conda package.
