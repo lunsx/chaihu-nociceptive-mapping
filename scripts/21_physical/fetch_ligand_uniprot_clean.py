@@ -27,7 +27,11 @@ valid = [a for a in all_acc if pat.match(a)]
 invalid = sorted(set(a for a in all_acc if not pat.match(a)))
 print("总", len(all_acc), "合法", len(valid), "非法", invalid)
 
-fields = "accession,gene_names,protein_name,mass,cc_subcellular_location,length"
+# ft_signal / ft_transmem are fetched only as a feature-level fallback for
+# entries whose SUBCELLULAR LOCATION comment is absent; they are not written to
+# the archived 6-column info table.
+fields = ("accession,gene_names,protein_name,mass,cc_subcellular_location,"
+          "length,ft_signal,ft_transmem")
 frames = []
 for i in range(0, len(valid), 25):
     batch = valid[i:i + 25]
@@ -46,6 +50,38 @@ for i in range(0, len(valid), 25):
     time.sleep(0.4)
 
 up = pd.concat(frames, ignore_index=True).drop_duplicates("Entry")
+
+# Feature-level fallback: when the CC location comment is missing, derive a
+# location note from the signal-peptide / transmembrane features, labelled as
+# feature-derived rather than a CC annotation. Entries with neither feature
+# stay blank rather than being assigned a secreted/membrane call by default.
+def _has(v):
+    return isinstance(v, str) and v.strip() not in ("", "nan", "NaN")
+
+def fallback_location(row):
+    cc = row.get("Subcellular location [CC]")
+    if _has(cc):
+        return cc
+    sig = row.get("Signal peptide")
+    tm = row.get("Transmembrane")
+    if _has(sig) and not _has(tm):
+        return ("Signal peptide " + sig.split(";")[0].strip() +
+                " (UniProt feature, secretion signal); no transmembrane feature; "
+                "UniProtKB reviewed. Note: the UniProt entry carries no "
+                "SUBCELLULAR LOCATION comment; this entry is derived from the "
+                "signal-peptide feature rather than a CC location annotation.")
+    if _has(tm):
+        return ("Transmembrane feature " + tm.split(";")[0].strip() +
+                " (UniProt feature); UniProtKB reviewed. Note: derived from "
+                "the transmembrane feature rather than a CC location annotation.")
+    return cc
+
+up["Subcellular location [CC]"] = up.apply(fallback_location, axis=1)
+# Drop the intermediate feature columns before writing the archived table.
+for feat in ("Signal peptide", "Transmembrane"):
+    if feat in up.columns:
+        up = up.drop(columns=[feat])
+
 up.to_csv(os.path.join(OUT, "ligand_uniprot_info.csv"),
           index=False, encoding="utf-8-sig")
 pd.DataFrame({"invalid_uniprot": invalid}).to_csv(

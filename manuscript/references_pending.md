@@ -46,5 +46,7 @@
 - Human Protein Atlas (HPA) Blood Atlas：访问/缓存于 2026-11 分析期；本地缓存未单独记录 release 版本，定稿前如需精确归档版本需回查 HPA 发布记录（正文已引 Uhlén 2015 / 2019 综述性条目）。
 
 ## 待作者本人核实
-- 主稿引言写作 "NicheVar"；本轮检索到的相近工具为 NicheNet（Browaeys 2020; Sang-aram 2025）。二者名称不符，**不得擅自替换**，需作者确认原稿实际所指后再定引用。
-- 通讯作者邮箱 gaotianhui@qlmu.edu.cn、高天慧 ORCID：需向本人核实，正式投稿前不留占位。
+- 主稿引言写作 "NicheVar"。轮12 公开检索：未发现名为 NicheVar 的细胞通讯推断工具；`nichevar` 仅为 R 包 indicspecies 中计算生态位宽度方差的函数，与 CCC 无关。已引的相近 CCC 工具为 NicheNet（Browaeys 2020; Sang-aram 2025）。**不得擅自替换**，需作者确认原稿实际所指后再定引用；若确为 NicheNet，可改挂现有 `browaeys2020nichenet` / `sangaram2024nichenet` 锚点。
+- 通讯作者邮箱 gaotianhui@qlmu.edu.cn、高天慧 ORCID：需向本人核实，正式投稿前不留占位。Fengkai Liu ORCID 0009-0008-8294-6292 已登记于稿。
+- 基金号 82505032（国自然青年）已回填主稿 Funding 段；其与本研究的资助归属需通讯作者投稿前最终确认。
+- 3.0 冻结快照的 Zenodo DOI 尚未发布，稿中未预分配；旧 badge（10.5281/zenodo.24283745）对应 v2.1.1 方剂版本，仅作历史归档标识。

@@ -206,12 +206,14 @@ A falsifiable, physics-constrained design reduces thousands of co-expressed liga
 
 ## Declarations
 
-**Funding.** Not applicable.
+**Funding.** This work was supported by the National Natural Science Foundation of China (Youth Science Fund, grant No. 82505032).
+
+**Ethics statement.** This study used only publicly available, de-identified secondary datasets; no new human subjects, animal experiments, or primary cell experiments were performed. Original dataset ethical approvals and informed consent are documented in their respective public accessions.
 
 **Conflicts of interest.** The authors declare no competing interests.
 
 **Data availability.** All public datasets used are identified in the repository data manifest with download links. Versioned intermediate result tables are tracked in the repository; large binary inputs and the donor-level pseudobulk matrix are excluded from version control and can be regenerated from the raw objects through the documented stage scripts. Exploratory posterior summaries are regenerable by rerunning the corresponding stage script; the manifest records download links and the checksum verification procedure.
 
-**Code availability.** The analysis code, environment specification, pipeline documentation, and checksum verification tools are available in the public versioned repository.
+**Code availability.** The analysis code, environment specification, pipeline documentation, and checksum verification tools are available at the public versioned repository: https://github.com/lunsx/chaihu-nociceptive-mapping. The frozen 3.0 snapshot will be archived on Zenodo with a DOI assigned after release.
 
 **Authors' contributions.** Conceptualization, methodology, software, validation, and writing were carried out by both authors; the detailed CRediT role division is to be confirmed by the corresponding author before submission. Both authors approved the final manuscript.
