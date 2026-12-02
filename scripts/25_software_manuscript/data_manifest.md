@@ -32,7 +32,7 @@ GEO FTP 基址：`https://ftp.ncbi.nlm.nih.gov/geo/series/<GSEnnn>/<GSE>/suppl/`
 | interactions.csv | IUPHAR/GtoPdb 相互作用（约 7.4 MB，读取须 skiprows=1） | https://www.guidetopharmacology.org/DATA/interactions.csv |
 | GtP_to_UniProt_mapping.csv | IUPHAR 到 UniProt 映射 | https://www.guidetopharmacology.org/DATA/GtP_to_UniProt_mapping.csv |
 | endogenous_ligand_pairings_all.csv | 内源配体配对 | https://www.guidetopharmacology.org/DATA/endogenous_ligand_pairings_all.csv |
-| PPB-Affinity.xlsx | 整合 PPI 亲和力（12062 条带 KD，1.38 MB） | https://raw.githubusercontent.com/Huatsing-Lau/PPB-Affinity-DataPrepWorkflow/main/processed_data/PPB-Affinity.xlsx |
+| PPB-Affinity.xlsx | 整合 PPI 亲和力（12062 条带 KD，1.38 MB） | GitHub `main` @ commit f1a1698ba8（2024-08-22）：https://raw.githubusercontent.com/Huatsing-Lau/PPB-Affinity-DataPrepWorkflow/main/processed_data/PPB-Affinity.xlsx ；本地缓存于 2026-11 分析期 |
 
 IUPHAR 下载页 https://www.guidetopharmacology.org/download.jsp（文件版本 2026.3.1，published 2026-10-12）。复合物最小映射原则见 https://www.guidetopharmacology.org/faq.jsp。MPAD 完整数据需填表单、download.jsp 链接已死，本轮未取得。
 

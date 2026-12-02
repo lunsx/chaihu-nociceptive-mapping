@@ -16,7 +16,7 @@ Pair-specific binding affinities were drawn from resources whose access status a
 |---|---|---|---|---|
 | Human Protein Atlas Blood Atlas [uhlen2015hpa, uhlen2019secretome] | Ligand blood/plasma concentration (pg/L) | HPA Blood Atlas online snapshot cached during the 2026-11 analysis period; exact release version not separately recorded in the local cache | Antibody immunoassay (IM) preferred; mass spectrometry (MS) fallback | `ligand_blood_concentration.csv` (blood_IM_pg_per_L, blood_MS_pg_per_L) |
 | IUPHAR/BPS Guide to Pharmacology | Pair/receptor affinity, complex subunit mapping | Data file version 2026.3.1, published 2026-10-12 | Curated endogenous ligand–receptor interactions | `interactions.csv`, `GtP_to_UniProt_mapping.csv` |
-| PPB-Affinity (public GitHub) | Integrated protein–protein affinities with KD | Public repository snapshot, 12,062 KD entries | Curated PPI affinity compilation | `PPB-Affinity.xlsx` |
+| PPB-Affinity (public GitHub) | Integrated protein–protein affinities with KD | GitHub `main` @ commit f1a1698ba8 (2024-08-22); 12,062 KD entries; cached during the 2026-11 analysis period | Curated PPI affinity compilation | `PPB-Affinity.xlsx` |
 | HGNC–MGI official symbol correspondence | Human-to-mouse receptor mapping | Official gene-symbol convention; unresolved IDs kept missing | Symbol ortholog lookup | Applied in `31_endpoints` replication scripts |
 
 Plasma concentration was converted from pg/L to molar units using the ligand molecular mass (UniProt kDa). Where both IM and MS values existed, IM was used; otherwise MS was used. No imputation was performed for missing concentrations.

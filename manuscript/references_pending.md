@@ -40,10 +40,10 @@
 - Quintard C, Tubbs E, Jonsson G, et al. A microfluidic platform integrating functional vascularized organoids-on-chip. Nat Commun. 2024;15(1):1452. PMID 38365780; DOI 10.1038/s41467-024-45710-4; PMCID PMC10873332.（更正：文章号 1452，原记 1451）
 - Ingber DE. Reverse Engineering Human Pathophysiology with Organs-on-Chips. Cell. 2016;164(6):1105–1109. PMID 26967278; DOI 10.1016/j.cell.2016.02.049.
 
-## 仍待核：数据库/工具资源（需记录版本与访问日期）
-- IUPHAR/BPS Guide to Pharmacology。版本与访问日期待核，与补充材料 S1 版本表对齐。
-- PPB-Affinity 资源。版本/访问日期待核。
-- Human Protein Atlas (HPA) Blood Atlas。发布版本/访问日期待核（正文已引 Uhlén 2015 / 2019 综述性条目）。
+## 数据库/工具资源版本核对状态（2026-12-02）
+- IUPHAR/BPS Guide to Pharmacology：已核，data file 版本 2026.3.1（published 2026-10-12），见补充材料 S1a 表。
+- PPB-Affinity：已核，GitHub `Huatsing-Lau/PPB-Affinity-DataPrepWorkflow` main @ commit f1a1698ba8（2024-08-22），本地 12,062 条 KD，缓存于 2026-11 分析期。
+- Human Protein Atlas (HPA) Blood Atlas：访问/缓存于 2026-11 分析期；本地缓存未单独记录 release 版本，定稿前如需精确归档版本需回查 HPA 发布记录（正文已引 Uhlén 2015 / 2019 综述性条目）。
 
 ## 待作者本人核实
 - 主稿引言写作 "NicheVar"；本轮检索到的相近工具为 NicheNet（Browaeys 2020; Sang-aram 2025）。二者名称不符，**不得擅自替换**，需作者确认原稿实际所指后再定引用。
