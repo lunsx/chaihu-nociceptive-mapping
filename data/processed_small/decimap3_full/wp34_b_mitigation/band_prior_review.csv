@@ -1,0 +1,6 @@
+﻿active_band,n_paths,band_low_prior,band_high_prior,f_low_in_table,f_high_in_table,ligand_receptor,band_consistent
+cofactor,3,0.2,0.6,[0.2],[0.6],GAS6-AXL; GAS6-TYRO3; GAS6-MERTK,True
+free,13,0.7,1.0,[0.7],[1.0],BMP10-ALK1; GDF2-ALK1; PDGFB-PDGFR; TNFSF13B-BCMA; TNFSF13B-TACI; TNFSF13-TACI; TNFSF13-BCMA; CD40LG-CD40; TNFSF14-LTBR; TNFSF13B-BAFFR; FASLG-FAS; IL1B-IL1R1; TNFSF10-DR4,True
+latent,1,0.05,0.3,[0.05],[0.3],TGFB1-TGFBR2,True
+non_signaling,4,,,[],[],LCN2-SLC22A17; VEGFA-NRP2; PGF-FLT1; IL1B-IL1R2,True
+particle,1,0.1,0.5,[0.1],[0.5],APOE-TREM2,True

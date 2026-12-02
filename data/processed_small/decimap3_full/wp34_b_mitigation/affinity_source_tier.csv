@@ -1,0 +1,23 @@
+﻿path_id,ligand_receptor,affinity_type,receptor_class,sources,assay,caveat,Kd_median_nM,source_tier,source_ref_kind,role_note
+P0829,LCN2-SLC22A17,binding_Kd,内吞清除受体(非信号),PMC10451079,Kd,92pM为小鼠数据，人源有争议；内吞非信号,0.092,assay_method_unannotated,citable_or_db_ref,内吞清除受体(非信号)
+P0034,APOE-TREM2,binding_Kd,髓系免疫受体,JBC2015/Atagi2013/BLI2021,Kd/ELISA/BLI,Kd方法学差异大(6.7-590nM)；APOE以脂蛋白颗粒存在,300.0,assay_method_annotated,citable_or_db_ref,髓系免疫受体
+P0038,BMP10-ALK1,binding_Kd,BMP信号受体复合物,PMC3431715/SPR,Kd/SPR,BMP10-ALK1约10-34pM,0.02,assay_method_annotated,citable_or_db_ref,BMP信号受体复合物
+P0272,GDF2-ALK1,binding_Kd,BMP信号受体复合物,NatCommun/SPR,Kd/SPR,BMP9-ALK1约45pM，复合物映射至ALK1,0.045,assay_method_annotated,citable_or_db_ref,BMP信号受体复合物
+P0567,TGFB1-TGFBR2,binding_Kd,TGF信号受体(激酶),Goto2026/SPR,Kd/SPR,TGFB1-TGFBR2约0.113nM(50-1370pM),0.113,assay_method_annotated,citable_or_db_ref,TGF信号受体(激酶)
+P0457,PDGFB-PDGFR,binding_Kd,RTK信号受体,JBC1991/SciRep2020,Kd,经典0.5-1nM，2020参考蛋白法420-830nM争议大,1.0,assay_method_unannotated,citable_or_db_ref,RTK信号受体
+P0593,TNFSF13B-BCMA,binding_Kd,B细胞免疫受体,BindingStudies,Kd,BAFF-BCMA范围极宽，不确定性大,0.223,assay_method_unannotated,citable_or_db_ref,B细胞免疫受体
+P0591,TNFSF13B-TACI,binding_Kd,B细胞免疫受体,BindingStudies,Kd,BAFF-TACI约0.265nM,0.265,assay_method_unannotated,citable_or_db_ref,B细胞免疫受体
+P0589,TNFSF13-TACI,binding_Kd,B细胞免疫受体,PMC2654184/BLI,Kd/SPR/BLI,APRIL-TACI约6.4nM,6.4,assay_method_annotated,citable_or_db_ref,B细胞免疫受体
+P0263,GAS6-AXL,binding_Kd,TAM信号受体(PtdSer协同),Hafizi2006/PNAS2017,Kd/SPR,GAS6-AXL约2nM，激活需PtdSer三方组装,2.0,assay_method_annotated,citable_or_db_ref,TAM信号受体(PtdSer协同)
+P0265,GAS6-TYRO3,binding_Kd,TAM信号受体(PtdSer协同),Hafizi2006,Kd/SPR,GAS6-TYRO3约4.2nM,4.2,assay_method_annotated,citable_or_db_ref,TAM信号受体(PtdSer协同)
+P0590,TNFSF13-BCMA,binding_Kd,B细胞免疫受体,PMC2654184/BLI,Kd/BLI,APRIL-BCMA约16nM,16.0,assay_method_annotated,citable_or_db_ref,B细胞免疫受体
+P0609,VEGFA-NRP2,binding_Kd,共受体(非独立信号),PMC6149436,Kd,VEGFA165-NRP2约0.7nM,0.7,assay_method_unannotated,citable_or_db_ref,共受体(非独立信号)
+P0811,CD40LG-CD40,binding_Kd,免疫共刺激受体,PMC5477003/tCD156,Kd/SPR,单体0.5-7nM，三聚体~2nM,2.0,assay_method_annotated,citable_or_db_ref,免疫共刺激受体
+P0264,GAS6-MERTK,binding_Kd,TAM信号受体(PtdSer协同),Hafizi2006,Kd/SPR,GAS6-MERTK约9.7nM,9.7,assay_method_annotated,citable_or_db_ref,TAM信号受体(PtdSer协同)
+P0450,PGF-FLT1,binding_Kd,VEGFR1 RTK(常作decoy),MDPI2020,Kd,PGF-FLT1约170pM,0.17,assay_method_unannotated,citable_or_db_ref,VEGFR1 RTK(常作decoy)
+P0594,TNFSF14-LTBR,binding_Kd,免疫共刺激受体,PMC4777839,Kd,LIGHT-LTBR 1.3nM(0.017-126),1.3,assay_method_unannotated,citable_or_db_ref,免疫共刺激受体
+P0592,TNFSF13B-BAFFR,binding_Kd,B细胞免疫受体,PMC2654184,Kd,BAFF-BAFFR约16nM,16.0,assay_method_unannotated,citable_or_db_ref,B细胞免疫受体
+P0579,FASLG-FAS,binding_Kd,死亡受体(凋亡),SPR/PMC3541234,Kd/SPR,FasL约14nM,14.0,assay_method_annotated,citable_or_db_ref,死亡受体(凋亡)
+P0348,IL1B-IL1R1,binding_Kd,IL1信号受体,PMC8915186/PNAS,Kd,IL1β-IL1R1约0.1-1nM(早期20-50pM),1.0,assay_method_unannotated,citable_or_db_ref,IL1信号受体
+P0581,TNFSF10-DR4,binding_Kd,死亡受体(凋亡),ITC37C/IUPHAR,Kd/ITC,TRAIL-DR4约70nM,70.0,assay_method_annotated,citable_or_db_ref,死亡受体(凋亡)
+P0349,IL1B-IL1R2,binding_Kd,诱饵受体(decoy),R&D/Semantic,Kd,IL1β-IL1R2约2nM，decoy,2.0,assay_method_unannotated,citable_or_db_ref,诱饵受体(decoy)
