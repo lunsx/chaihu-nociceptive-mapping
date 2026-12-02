@@ -1,0 +1,16 @@
+﻿path_id,ligand_symbol,ligand_uniprot,receptor_symbol,receptor_uniprot,evidence_tier,exposure_pqtl,receptor_qtl,candidate_outcome,blocker,priority
+P0131,CCL5,P13501,CCR1,P32246,Tier1_循环可达+供给稳健,配体血浆蛋白 pQTL,受体 eQTL/pQTL 敏感性对照,肝病(PSC/PBC/纤维化)、疼痛/感觉神经表型,缺 pQTL/GWAS 摘要统计; OpenGWAS 需 JWT,1
+P0132,CCL5,P13501,CCR3,P51677,Tier1_循环可达+供给稳健,配体血浆蛋白 pQTL,受体 eQTL/pQTL 敏感性对照,肝病、疼痛/感觉神经表型,同上,1
+P0034,APOE,P02649,TREM2;TYROBP,complex,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL,受体复合物 eQTL,肝病、神经/炎症表型,复合物工具变量需亚基分别取 SNP,2
+P0272,GDF2,Q9UK05,ACVRL1;ACVR2A,complex,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL,受体复合物 eQTL,肝病、血管/炎症表型,同上,2
+P0567,TGFB1,P01137,TGFBR2;ACVR1,complex,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL(活性/latent 需注明),受体复合物 eQTL,肝纤维化、炎症表型,latent 复合物 pQTL 解释需谨慎,2
+P0456,PDGFB,P01127,PDGFRA,P16234,Tier2_需局部富集+供给稳健,配体血浆蛋白 pQTL,受体 eQTL,肝病、血管/纤维化表型,缺摘要统计,2
+P0458,PDGFB,P01127,PDGFRB,P09619,Tier2_需局部富集+供给稳健,配体血浆蛋白 pQTL,受体 eQTL,肝病、血管/纤维化表型,缺摘要统计,2
+P0593,TNFSF13B,Q9Y275,TNFRSF17 (BCMA),Q02223,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL,受体 eQTL,免疫/炎症、肝病表型,缺摘要统计,2
+P0591,TNFSF13B,Q9Y275,TNFRSF13B (TACI),O14836,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL,受体 eQTL,免疫/炎症、肝病表型,缺摘要统计,2
+P0589,TNFSF13,O75888,TNFRSF13B (TACI),O14836,Tier3_数据不足(已穷尽主流库),配体血浆蛋白 pQTL,受体 eQTL,免疫/炎症、肝病表型,缺摘要统计,2
+P0263,GAS6,Q14393,AXL,P30530,Tier3_局部旁分泌+供给稳健,配体血浆蛋白 pQTL,受体 eQTL,炎症、肝病表型,缺摘要统计,2
+P0495,PSAP,P07602,GPR37,O15354,Provisional_功能结合线索(无平衡结合Kd),配体血浆蛋白 pQTL,受体 eQTL,疼痛/感觉神经表型,无平衡 Kd; 遗传锚定仅作线索,3
+P0496,PSAP,P07602,GPR37L1,O60883,Provisional_功能结合线索(无平衡结合Kd),配体血浆蛋白 pQTL,受体 eQTL,疼痛/感觉神经表型,无平衡 Kd; 遗传锚定仅作线索,3
+P0157,CXCL12,P48061,CXCR4,P61073,Tier2_需局部富集+供给稳健,配体血浆蛋白 pQTL,受体 eQTL,肝病、迁移/炎症表型,缺摘要统计,2
+P0162,CXCL2,P19875,CXCR2,P25025,Tier2_需局部富集+供给稳健,配体血浆蛋白 pQTL,受体 eQTL,炎症、肝病表型,缺摘要统计,2
