@@ -20,8 +20,11 @@ def select_cis(df: pd.DataFrame, chrom: str | None = None,
                window: int = 1_000_000) -> pd.DataFrame:
     """Keep variants within `window` bp of the gene body (same chromosome).
 
-    Coordinates are GRCh37/Hg19 when supplied. If coordinates are missing the
-    window filter is skipped (only p-value / strength filters apply).
+    Coordinate build must match the caller's dataset: UKB-PPP pQTL and GTEx v10
+    eQTL are GRCh38; UKBB-SAIGE-HRC outcome VCFs are GRCh37/hg19. Mixing
+    builds in a position filter produces no overlap. If coordinates are
+    missing the window filter is skipped (only p-value / strength filters
+    apply).
     """
     if chrom is None or start is None or end is None:
         return df
